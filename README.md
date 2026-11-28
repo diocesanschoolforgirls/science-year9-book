@@ -29,4 +29,6 @@ The diagrams are inline SVG. The optics figures are not sketched; the ray paths 
 
 `index.html` is the whole thing. Open it in a browser to see changes.
 
-The page is marked `noindex` and the repository includes a `robots.txt` that disallows crawling, so it does not appear in search results. The link works for anyone given it.
+The page carries a `noindex, nofollow` meta tag, so it does not appear in search results. The link works for anyone given it.
+
+There is deliberately no `robots.txt` here: crawlers only read one at the root of a domain, and this site is served from a sub-path of `interactives.diocesan.school.nz`, so a file in this repository would have no effect. A site-wide rule would have to go in whichever repository serves that domain root.
