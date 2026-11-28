@@ -266,6 +266,20 @@
     white-space: nowrap;
   }
 
+  .print-link {
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+    white-space: nowrap;
+  }
+
+  .print-link:hover,
+  .print-link:focus-visible { border-bottom-color: var(--ink-soft); }
+
   @media print {
     .controls { display: none; }
     body { background: #fff; font-size: 12pt; line-height: 1.6; }
@@ -293,6 +307,7 @@
     <input type="range" id="space" min="0" max="5" step="1" value="2" list="spaceticks">
     <datalist id="spaceticks"><option value="0"></option><option value="1"></option><option value="2"></option><option value="3"></option><option value="4"></option><option value="5"></option></datalist>
   </span>
+  <a class="print-link" href="Salt-Light-Water-and-Us.pdf">PDF to print</a>
 </div>
 
 <div class="page">
