@@ -1,0 +1,1575 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A short book covering four Year 9 science topics: atoms and salts, light and lenses, water, and living things.">
+<title>Salt, Light, Water, and Us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,400&family=IBM+Plex+Serif:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FBFAF6;
+    --ink: #2E2C29;
+    --ink-soft: #5E5A54;
+    --rule: #DCD6CA;
+    --tint: #F2EEE4;
+    --measure: 33em;
+    --fs: 1.0625rem;
+    --lh: 1.75;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: var(--fs);
+    line-height: var(--lh);
+    letter-spacing: 0.005em;
+  }
+
+  .page {
+    max-width: min(var(--measure), 46rem);
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem;
+  }
+
+  section { margin: 0 0 4.5rem; }
+
+  h1, h2, h3 {
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  h1 {
+    font-size: 2.1em;
+    margin: 0 0 0.6rem;
+  }
+
+  h2 {
+    font-size: 1.5em;
+    margin: 0 0 1.75rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  h3 {
+    font-size: 1.18em;
+    margin: 3rem 0 0.9rem;
+  }
+
+  h3:first-of-type { margin-top: 0; }
+
+  p { margin: 0 0 1.25rem; }
+
+  .lead {
+    font-family: "IBM Plex Serif", Georgia, serif;
+    font-size: 1.15em;
+    color: var(--ink-soft);
+  }
+
+  .subtitle {
+    font-family: "IBM Plex Serif", Georgia, serif;
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 1.15em;
+    margin: 0 0 3rem;
+  }
+
+  ul { margin: 0 0 1.25rem; padding-left: 1.2rem; }
+  li { margin-bottom: 0.8rem; }
+
+  .note {
+    background: var(--tint);
+    border-radius: 2px;
+    padding: 1.4rem 1.5rem;
+    margin: 2rem 0;
+  }
+
+  .note p:last-child { margin-bottom: 0; }
+
+  .note-label {
+    display: block;
+    font-size: 0.82em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 0.6rem;
+  }
+
+  figure {
+    margin: 2.5rem 0;
+    text-align: center;
+  }
+
+  figure svg {
+    width: 100%;
+    height: auto;
+    max-width: 30em;
+    color: var(--ink);
+  }
+
+  figcaption {
+    font-size: 0.95em;
+    color: var(--ink-soft);
+    margin-top: 1rem;
+    text-align: left;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    font-size: 0.98em;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 0.7rem 0.8rem 0.7rem 0;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: 500;
+    color: var(--ink-soft);
+    font-size: 0.88em;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .term { font-weight: 500; }
+
+  .glossary dt {
+    font-weight: 500;
+    margin-top: 1.4rem;
+  }
+
+  .glossary dd {
+    margin: 0.3rem 0 0;
+    color: var(--ink-soft);
+  }
+
+  .contents-item {
+    display: block;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .contents-item:first-of-type { border-top: 1px solid var(--rule); }
+
+  .contents-item span {
+    display: block;
+    color: var(--ink-soft);
+    font-size: 0.97em;
+  }
+
+  .end-mark {
+    margin: 3rem 0 0;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    font-style: italic;
+  }
+
+  .chapter-opener { page-break-before: always; }
+
+  .controls {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    padding: 0.7rem 1rem;
+    display: flex;
+    gap: 1.6rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .control {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .control-label {
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+
+  .control input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 8.5rem;
+    height: 1.4rem;
+    background: transparent;
+    cursor: pointer;
+    margin: 0;
+  }
+
+  .control input[type="range"]::-webkit-slider-runnable-track {
+    height: 3px;
+    background: var(--rule);
+    border-radius: 2px;
+  }
+
+  .control input[type="range"]::-moz-range-track {
+    height: 3px;
+    background: var(--rule);
+    border-radius: 2px;
+  }
+
+  .control input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    margin-top: -6.5px;
+    border-radius: 50%;
+    background: var(--ink-soft);
+    border: 2px solid var(--paper);
+  }
+
+  .control input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--ink-soft);
+    border: 2px solid var(--paper);
+  }
+
+  .control input[type="range"]:focus-visible {
+    outline: 2px solid var(--ink-soft);
+    outline-offset: 4px;
+  }
+
+  .control-sample {
+    color: var(--ink-soft);
+    min-width: 2.6rem;
+    white-space: nowrap;
+  }
+
+  @media print {
+    .controls { display: none; }
+    body { background: #fff; font-size: 12pt; line-height: 1.6; }
+    .page { max-width: none; padding: 0; }
+    section { margin-bottom: 2.5rem; }
+    h2 { page-break-after: avoid; }
+    h3 { page-break-after: avoid; }
+    figure, table, .note { page-break-inside: avoid; }
+    @page { margin: 22mm 20mm; }
+  }
+</style>
+</head>
+<body>
+
+<div class="controls" role="group" aria-label="Reading options">
+  <span class="control">
+    <label class="control-label" for="size">Text size</label>
+    <input type="range" id="size" min="0" max="7" step="1" value="1" list="sizeticks"
+           aria-describedby="sizeout">
+    <datalist id="sizeticks"><option value="0"></option><option value="1"></option><option value="2"></option><option value="3"></option><option value="4"></option><option value="5"></option><option value="6"></option><option value="7"></option></datalist>
+    <span class="control-sample" id="sizeout" aria-live="polite">Aa</span>
+  </span>
+  <span class="control">
+    <label class="control-label" for="space">Line spacing</label>
+    <input type="range" id="space" min="0" max="5" step="1" value="2" list="spaceticks">
+    <datalist id="spaceticks"><option value="0"></option><option value="1"></option><option value="2"></option><option value="3"></option><option value="4"></option><option value="5"></option></datalist>
+  </span>
+</div>
+
+<div class="page">
+
+<section>
+  <h1>Salt, Light, Water, and Us</h1>
+  <p class="subtitle">Four things, written down.</p>
+
+  <p class="lead">This is a book about four things: what everything is made of, how light bends, what is dissolved in water, and why every living thing turns out to be related to every other one.</p>
+
+  <p>They are the four topics your science class looked at this year.</p>
+</section>
+
+<section>
+  <h2>Before you start</h2>
+
+  <p>How this book is put together:</p>
+
+  <ul>
+    <li>The four chapters are independent. Any order works.</li>
+    <li>Everything a page needs is on that page, so nothing requires turning back.</li>
+    <li>There are no questions in the chapters.</li>
+    <li>Each chapter ends with the words it used, defined.</li>
+    <li>There is some extra material at the back.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>What is in here</h2>
+
+  <a class="contents-item" href="#salt">A World of Salt
+    <span>Atoms, the pattern in the periodic table, and how salts are built.</span></a>
+  <a class="contents-item" href="#light">Light, Changing
+    <span>What light does when it meets glass, and how lenses and eyes work.</span></a>
+  <a class="contents-item" href="#water">Wai and Kai
+    <span>Why water dissolves almost everything, and what is in the water near you.</span></a>
+  <a class="contents-item" href="#related">Are We Related?
+    <span>Living things, adaptations, DNA, and the answer to that question.</span></a>
+</section>
+
+<!-- ============ CHAPTER ONE ============ -->
+
+<section class="chapter-opener" id="salt">
+  <h2>A World of Salt</h2>
+
+  <p class="lead">This chapter is about what everything is made of, and about one particular family of substances that gets built when atoms swap parts.</p>
+</section>
+
+<section>
+  <h3>Everything is made of atoms</h3>
+
+  <p>Every object you have ever touched is made of atoms. The book in your hands, the air above it, the hand itself.</p>
+
+  <p>Atoms are small in a way that is difficult to picture. If an atom were the size of a full stop on this page, you would be about the height of New Zealand.</p>
+
+  <p>There are only about ninety different kinds of atom that occur naturally. Everything that exists is made from those ninety, arranged in different ways.</p>
+
+  <p>A substance made of only one kind of atom is called an <span class="term">element</span>. Gold is an element. So is oxygen, and so is carbon.</p>
+</section>
+
+<section>
+  <h3>Inside an atom</h3>
+
+  <p>An atom is not solid all the way through. It has a tiny heavy centre, called the <span class="term">nucleus</span>, and the rest of it is mostly empty space with electrons moving through it.</p>
+
+  <p>An atom contains three kinds of particle, and no others.</p>
+
+  <table>
+    <tr><th>Particle</th><th>Where it is</th><th>Charge</th><th>Mass</th></tr>
+    <tr><td>Proton</td><td>In the nucleus</td><td>Positive, +1</td><td>1</td></tr>
+    <tr><td>Neutron</td><td>In the nucleus</td><td>None</td><td>1</td></tr>
+    <tr><td>Electron</td><td>Moving around the outside</td><td>Negative, &minus;1</td><td>Almost nothing</td></tr>
+  </table>
+
+  <p>The masses in that last column are not grams. They are a comparison. A proton and a neutron weigh about the same as each other, and an electron weighs so little next to them that it is usually ignored. Nearly all of an atom's mass sits in that tiny nucleus.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 240" role="img" aria-label="Diagram of an atom: a small nucleus at the centre containing protons and neutrons, with two rings of electrons around it.">
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="180" cy="120" r="55"/>
+        <circle cx="180" cy="120" r="95"/>
+      </g>
+      <circle cx="180" cy="120" r="20" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <circle cx="174" cy="115" r="5.5" fill="currentColor"/>
+      <circle cx="187" cy="118" r="5.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <circle cx="178" cy="128" r="5.5" fill="currentColor"/>
+      <circle cx="189" cy="129" r="5.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <g fill="currentColor">
+        <circle cx="180" cy="65" r="4.5"/>
+        <circle cx="235" cy="120" r="4.5"/>
+        <circle cx="180" cy="175" r="4.5"/>
+        <circle cx="125" cy="120" r="4.5"/>
+        <circle cx="180" cy="25" r="4.5"/>
+        <circle cx="247" cy="188" r="4.5"/>
+        <circle cx="113" cy="188" r="4.5"/>
+      </g>
+      <g font-family="IBM Plex Sans, sans-serif" font-size="12" fill="currentColor">
+        <text x="300" y="30">electrons</text>
+        <text x="300" y="124">nucleus:</text>
+        <text x="300" y="140">protons and</text>
+        <text x="300" y="156">neutrons</text>
+      </g>
+      <g stroke="currentColor" stroke-width="0.8" fill="none">
+        <path d="M296 26 L186 25"/>
+        <path d="M296 128 L204 122"/>
+      </g>
+    </svg>
+    <figcaption>An atom, drawn much larger than it is and much simpler than it is. The filled circles in the nucleus are protons, the open ones are neutrons. The real thing has no neat rings, but the rings are a useful way to draw it, and the rest of this chapter uses them.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>Two numbers tell you which atom you have</h3>
+
+  <p>What makes gold different from carbon is simply how many protons are in the nucleus. Carbon has six. Gold has seventy-nine. Change the number of protons and you have changed which element it is.</p>
+
+  <p>So the number of protons gets a name. It is the <span class="term">atomic number</span>, and it identifies the element completely.</p>
+
+  <p>The second number is the <span class="term">mass number</span>, which is the protons and the neutrons added together. Since those two particles carry nearly all the mass, counting them tells you roughly how heavy the atom is.</p>
+
+  <div class="note">
+    <span class="note-label">An example</span>
+    <p>An atom of sodium has 11 protons and 12 neutrons.</p>
+    <p>Its atomic number is 11. Its mass number is 23.</p>
+    <p>A neutral atom has as many electrons as protons, so this one has 11 electrons too. The positives and the negatives cancel, and the atom overall has no charge.</p>
+  </div>
+</section>
+
+<section>
+  <h3>Same element, different weight</h3>
+
+  <p>The number of protons is fixed for an element. The number of neutrons is not, quite. Two atoms of the same element can hold different numbers of neutrons, and when they do, they are called <span class="term">isotopes</span> of each other.</p>
+
+  <p>They are still the same element. They behave the same way chemically. They just weigh slightly different amounts.</p>
+
+  <p>Carbon is the famous example. Nearly all carbon atoms have six neutrons. A very small fraction have eight, and that version is slightly unstable, breaking down at a rate that is steady and known. Anything that was once alive contains carbon, so measuring how much of the unstable kind is left tells you how long ago it died. That is carbon dating, and it is how we know the age of a wooden tool or a bone.</p>
+</section>
+
+<section>
+  <h3>Where the electrons sit</h3>
+
+  <p>Electrons are not scattered randomly. They occupy layers around the nucleus, usually called <span class="term">shells</span>, and the shells fill from the inside out.</p>
+
+  <p>The first shell holds up to 2 electrons. The next holds up to 8. The one after that holds 8 as well, for the first twenty elements at least.</p>
+
+  <p>So for sodium, with its 11 electrons: 2 in the first shell, 8 in the second, and 1 left over in the third. That gets written as <span class="term">2, 8, 1</span>, and that short piece of notation is called the electron configuration.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 220" role="img" aria-label="Shell diagram of a sodium atom showing two electrons in the first shell, eight in the second, and one in the third.">
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="150" cy="110" r="30"/>
+        <circle cx="150" cy="110" r="60"/>
+        <circle cx="150" cy="110" r="90"/>
+      </g>
+      <text x="150" y="115" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="currentColor">Na</text>
+      <g fill="currentColor">
+        <circle cx="150" cy="80" r="4"/><circle cx="150" cy="140" r="4"/>
+        <circle cx="150" cy="50" r="4"/><circle cx="192" cy="68" r="4"/><circle cx="210" cy="110" r="4"/><circle cx="192" cy="152" r="4"/>
+        <circle cx="150" cy="170" r="4"/><circle cx="108" cy="152" r="4"/><circle cx="90" cy="110" r="4"/><circle cx="108" cy="68" r="4"/>
+        <circle cx="150" cy="20" r="4"/>
+      </g>
+      <g font-family="IBM Plex Sans, sans-serif" font-size="12" fill="currentColor">
+        <text x="265" y="24">1 electron out here</text>
+        <text x="265" y="76">8 electrons</text>
+        <text x="265" y="116">2 electrons</text>
+        <text x="265" y="186">written as 2, 8, 1</text>
+      </g>
+      <g stroke="currentColor" stroke-width="0.8" fill="none">
+        <path d="M261 20 L158 19"/>
+        <path d="M261 72 L196 66"/>
+        <path d="M261 112 L156 82"/>
+      </g>
+    </svg>
+    <figcaption>Sodium, with 11 electrons arranged in three shells. The single electron in the outer shell is the one that matters for everything that follows.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>How the periodic table is arranged</h3>
+
+  <p>The elements are laid out in order of atomic number, left to right, row by row. The rows are where the arrangement carries information.</p>
+
+  <p>Each row ends when a shell fills up. The next element starts a new row, because it has started a new shell. So everything in a column has the same number of electrons in its outer shell.</p>
+
+  <p>That is the whole pattern, and it is what makes the table useful. Elements in the same column behave alike, because chemical behaviour is almost entirely about outer electrons. The first column is all soft, highly reactive metals. The last column is all gases that react with essentially nothing. Both of those follow from the number of outer electrons the column shares.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 200" role="img" aria-label="Simplified periodic table grid showing the first twenty elements arranged in rows and columns.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <rect x="20" y="30" width="26" height="26"/>
+          <rect x="378" y="30" width="26" height="26"/>
+          <rect x="20" y="60" width="26" height="26"/><rect x="50" y="60" width="26" height="26"/>
+          <rect x="258" y="60" width="26" height="26"/><rect x="288" y="60" width="26" height="26"/><rect x="318" y="60" width="26" height="26"/><rect x="348" y="60" width="26" height="26"/><rect x="378" y="60" width="26" height="26"/>
+          <rect x="20" y="90" width="26" height="26"/><rect x="50" y="90" width="26" height="26"/>
+          <rect x="258" y="90" width="26" height="26"/><rect x="288" y="90" width="26" height="26"/><rect x="318" y="90" width="26" height="26"/><rect x="348" y="90" width="26" height="26"/><rect x="378" y="90" width="26" height="26"/>
+          <rect x="20" y="120" width="26" height="26"/><rect x="50" y="120" width="26" height="26"/>
+        </g>
+        <text x="33" y="48" text-anchor="middle">H</text>
+        <text x="391" y="48" text-anchor="middle">He</text>
+        <text x="33" y="78" text-anchor="middle">Li</text><text x="63" y="78" text-anchor="middle">Be</text>
+        <text x="271" y="78" text-anchor="middle">B</text><text x="301" y="78" text-anchor="middle">C</text><text x="331" y="78" text-anchor="middle">N</text><text x="361" y="78" text-anchor="middle">O</text><text x="391" y="78" text-anchor="middle">F</text>
+        <text x="33" y="108" text-anchor="middle">Na</text><text x="63" y="108" text-anchor="middle">Mg</text>
+        <text x="271" y="108" text-anchor="middle">Al</text><text x="301" y="108" text-anchor="middle">Si</text><text x="331" y="108" text-anchor="middle">P</text><text x="361" y="108" text-anchor="middle">S</text><text x="391" y="108" text-anchor="middle">Cl</text>
+        <text x="33" y="138" text-anchor="middle">K</text><text x="63" y="138" text-anchor="middle">Ca</text>
+        <text x="20" y="22" font-size="10">1 outer electron</text>
+        <text x="404" y="22" font-size="10" text-anchor="end">outer shell full</text>
+        <text x="20" y="168" font-size="10">Each column down this page shares an outer shell count.</text>
+        <text x="20" y="184" font-size="10">Each row across is one shell being filled.</text>
+      </g>
+    </svg>
+    <figcaption>The first twenty elements, with the middle of the table left out for clarity. The gap is real: it is where a set of metals sits that fills its shells in a more complicated order.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>Full outer shells</h3>
+
+  <p>An atom whose outer shell is completely full is stable, and does not readily react.</p>
+
+  <p>The elements in the last column of the table, helium and neon and argon, already have full outer shells. This is why they are so unreactive.</p>
+
+  <p>Every other atom has an outer shell that is partly filled, and those atoms will react, because reacting is how they reach a full one. Sodium, with its single outer electron, has a very easy route: lose that one electron, and the full shell underneath becomes the outer shell. Chlorine, which has seven in its outer shell and needs one more, has an equally easy route in the opposite direction: gain one.</p>
+
+  <p>Put sodium next to chlorine, and each one needs what the other has.</p>
+</section>
+
+<section>
+  <h3>Ions: atoms that have gained or lost electrons</h3>
+
+  <p>When an atom loses or gains an electron, the count of protons and electrons no longer matches. The positives and negatives stop cancelling, and the atom is left with an overall charge. A charged atom is called an <span class="term">ion</span>.</p>
+
+  <p>Lose an electron and you lose a negative, so what remains is positive. A positive ion is a <span class="term">cation</span>. Sodium does this, and becomes Na<sup>+</sup>.</p>
+
+  <p>Gain an electron and you gain a negative, so what remains is negative. A negative ion is an <span class="term">anion</span>. Chlorine does this, and becomes Cl<sup>&minus;</sup>.</p>
+
+  <p>The metals on the left of the table have few outer electrons and lose them, forming cations. The non-metals on the right need only a few more and gain them, forming anions. Where an element sits in the table tells you which it will do, and how many.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 150" role="img" aria-label="Diagram showing a sodium atom passing one electron to a chlorine atom, producing a positive sodium ion and a negative chloride ion.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="12" fill="currentColor">
+        <circle cx="70" cy="60" r="26" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="70" y="65" text-anchor="middle" font-size="14">Na</text>
+        <circle cx="330" cy="60" r="26" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="330" y="65" text-anchor="middle" font-size="14">Cl</text>
+        <g stroke="currentColor" stroke-width="1" fill="none">
+          <path d="M104 60 L292 60" stroke-dasharray="3 3"/>
+          <path d="M286 55 L292 60 L286 65"/>
+        </g>
+        <circle cx="198" cy="60" r="5" fill="currentColor"/>
+        <text x="198" y="42" text-anchor="middle" font-size="11">one electron moves across</text>
+        <text x="70" y="118" text-anchor="middle">becomes Na</text>
+        <text x="113" y="113" font-size="11">+</text>
+        <text x="330" y="118" text-anchor="middle">becomes Cl</text>
+        <text x="374" y="113" font-size="11">&minus;</text>
+      </g>
+    </svg>
+    <figcaption>Sodium hands over its one loose outer electron. Chlorine takes it, which completes its outer shell. Both now have full outer shells, and both now carry a charge.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>Opposite charges stick together</h3>
+
+  <p>Now there is a positive ion and a negative ion sitting next to each other, and opposite charges attract. They pull together, and they stay together.</p>
+
+  <p>That attraction is an <span class="term">ionic bond</span>, and the substance it produces is an <span class="term">ionic compound</span>.</p>
+
+  <p>The ions do not pair off one to one. Every positive ion pulls on every negative one around it, so what forms is a three-dimensional grid, repeating in every direction, with positives and negatives alternating. That grid is a crystal. It is why a grain of table salt, under a magnifier, is a tiny cube with flat faces: the shape of the grain is the shape of the arrangement inside.</p>
+
+  <p>Ionic compounds made this way are called <span class="term">salts</span>. Table salt is one of many.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 180" role="img" aria-label="A grid of alternating positive and negative ions, showing the repeating crystal arrangement of an ionic compound.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="12" fill="currentColor">
+        <g id="lat">
+          <circle cx="120" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="120" y="45" text-anchor="middle">+</text>
+          <circle cx="170" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="170" y="45" text-anchor="middle">&minus;</text>
+          <circle cx="220" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="220" y="45" text-anchor="middle">+</text>
+          <circle cx="270" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="270" y="45" text-anchor="middle">&minus;</text>
+          <circle cx="120" cy="90" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="120" y="95" text-anchor="middle">&minus;</text>
+          <circle cx="170" cy="90" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="170" y="95" text-anchor="middle">+</text>
+          <circle cx="220" cy="90" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="220" y="95" text-anchor="middle">&minus;</text>
+          <circle cx="270" cy="90" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="270" y="95" text-anchor="middle">+</text>
+          <circle cx="120" cy="140" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="120" y="145" text-anchor="middle">+</text>
+          <circle cx="170" cy="140" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="170" y="145" text-anchor="middle">&minus;</text>
+          <circle cx="220" cy="140" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="220" y="145" text-anchor="middle">+</text>
+          <circle cx="270" cy="140" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="270" y="145" text-anchor="middle">&minus;</text>
+        </g>
+        <g stroke="currentColor" stroke-width="0.6" opacity="0.5">
+          <path d="M135 40 H155 M185 40 H205 M235 40 H255"/>
+          <path d="M135 90 H155 M185 90 H205 M235 90 H255"/>
+          <path d="M135 140 H155 M185 140 H205 M235 140 H255"/>
+          <path d="M120 55 V75 M170 55 V75 M220 55 V75 M270 55 V75"/>
+          <path d="M120 105 V125 M170 105 V125 M220 105 V125 M270 105 V125"/>
+        </g>
+        <text x="300" y="92" font-size="11">and so on,</text>
+        <text x="300" y="108" font-size="11">in every direction</text>
+      </g>
+    </svg>
+    <figcaption>Inside a salt crystal. No ion belongs to any particular partner. Each is held by all of its neighbours, which is why salt crystals are hard and why it takes a lot of heat to melt them.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>Writing a formula is just balancing the charge</h3>
+
+  <p>A compound has no overall charge. The positives and the negatives in it have to cancel exactly. That rule is enough to work out the formula of any salt.</p>
+
+  <p>Sodium is Na<sup>+</sup> and chloride is Cl<sup>&minus;</sup>. One of each cancels, so the formula is NaCl.</p>
+
+  <p>Magnesium forms Mg<sup>2+</sup>, a charge of two. One chloride only cancels half of it, so two chlorides are needed, and the formula is MgCl<sub>2</sub>. The small number sits just after the ion it counts.</p>
+
+  <p>Calcium is Ca<sup>2+</sup> and oxide is O<sup>2&minus;</sup>. Those cancel one to one, so the formula is CaO, with no numbers needed.</p>
+
+  <div class="note">
+    <span class="note-label">The shortcut</span>
+    <p>Take enough of each ion that the total positive charge and the total negative charge come out the same.</p>
+    <p>Aluminium is Al<sup>3+</sup> and oxide is O<sup>2&minus;</sup>. Two aluminiums give +6, three oxides give &minus;6, so the formula is Al<sub>2</sub>O<sub>3</sub>. That compound is the main ingredient of rubies and sapphires.</p>
+  </div>
+</section>
+
+<section>
+  <h3>Some ions travel in groups</h3>
+
+  <p>Not every ion is a single atom. Some are small clusters of atoms, bonded firmly to each other, that carry a charge as a unit and move around as a unit. These are <span class="term">polyatomic ions</span>, which simply means ions of several atoms.</p>
+
+  <p>The common ones are worth recognising when you see them:</p>
+
+  <table>
+    <tr><th>Name</th><th>Formula</th><th>Found in</th></tr>
+    <tr><td>Sulfate</td><td>SO<sub>4</sub><sup>2&minus;</sup></td><td>Epsom salts, plaster</td></tr>
+    <tr><td>Nitrate</td><td>NO<sub>3</sub><sup>&minus;</sup></td><td>Fertiliser</td></tr>
+    <tr><td>Carbonate</td><td>CO<sub>3</sub><sup>2&minus;</sup></td><td>Limestone, shells, chalk</td></tr>
+    <tr><td>Hydroxide</td><td>OH<sup>&minus;</sup></td><td>Drain cleaner, soap making</td></tr>
+  </table>
+
+  <p>They follow exactly the same balancing rule as before. Copper is Cu<sup>2+</sup> and sulfate is SO<sub>4</sub><sup>2&minus;</sup>, so they cancel one to one and the formula is CuSO<sub>4</sub>. That is the vivid blue crystal that turns up in every school chemistry cupboard.</p>
+
+  <p>When more than one of a group is needed, the group gets brackets: calcium and hydroxide gives Ca(OH)<sub>2</sub>. The brackets are there to show that the 2 counts the whole OH group, not just the hydrogen.</p>
+</section>
+
+<section>
+  <h3>Salts, out in the world</h3>
+
+  <p>Sodium chloride is in the sea, in your blood, and on your chips. Your nerve cells carry their signals by moving sodium and potassium ions across their membranes. Calcium carbonate is limestone, chalk, and the shell of every mussel on the rocks. Calcium phosphate is most of your skeleton.</p>
+
+  <p>Salts are also how a great deal of harm is done. Nitrates from farm fertiliser wash into rivers and feed algae, which bloom, die, rot, and strip the oxygen from the water, taking the fish with it. Road salt, in countries that use it on ice, runs off into soil and freshwater and changes what can live there. Heavy metal salts from old industry sit in harbour sediment for decades.</p>
+
+  <p>The properties of a compound are not the properties of the elements in it. Sodium on its own is a metal reactive enough to catch fire in water. Chlorine on its own is a poisonous green gas. Transfer one electron from each sodium atom to each chlorine atom and the result is table salt.</p>
+</section>
+
+<section>
+  <h3>Words used here</h3>
+
+  <dl class="glossary">
+    <dt>Element</dt><dd>A substance made of only one kind of atom.</dd>
+    <dt>Nucleus</dt><dd>The small, heavy centre of an atom, holding the protons and neutrons.</dd>
+    <dt>Atomic number</dt><dd>The number of protons in an atom. It determines which element it is.</dd>
+    <dt>Mass number</dt><dd>The protons and neutrons added together.</dd>
+    <dt>Isotope</dt><dd>An atom of the same element with a different number of neutrons.</dd>
+    <dt>Shell</dt><dd>A layer where electrons sit. The first holds 2, the next two hold 8 each.</dd>
+    <dt>Electron configuration</dt><dd>How the electrons are spread across the shells, written like 2, 8, 1.</dd>
+    <dt>Ion</dt><dd>An atom that has lost or gained electrons, and so carries a charge.</dd>
+    <dt>Cation</dt><dd>A positive ion. It has lost electrons.</dd>
+    <dt>Anion</dt><dd>A negative ion. It has gained electrons.</dd>
+    <dt>Ionic bond</dt><dd>The attraction between a positive ion and a negative ion.</dd>
+    <dt>Ionic compound</dt><dd>A substance built from positive and negative ions in a repeating grid.</dd>
+    <dt>Salt</dt><dd>An ionic compound. Table salt is one of many.</dd>
+    <dt>Polyatomic ion</dt><dd>An ion made of several atoms joined together, carrying a charge as a group.</dd>
+  </dl>
+</section>
+
+<!-- ============ CHAPTER TWO ============ -->
+
+<section class="chapter-opener" id="light">
+  <h2>Light, Changing</h2>
+
+  <p class="lead">This chapter is about what light does when it passes from one material into another, and how that behaviour is used to correct vision.</p>
+</section>
+
+<section>
+  <h3>Seeing happens the other way round</h3>
+
+  <p>There is an old idea, going back to the Greeks, that seeing works by something travelling out of the eye to the object. It is incorrect, and our language reinforces it: we talk about looking <em>at</em> something, as though looking were sent out.</p>
+
+  <p>Light travels in the other direction. It arrives from a source, bounces off the object, and travels into your eye. You see a chair because light has hit the chair, scattered off it in all directions, and some tiny fraction of that scattered light has landed on the back of your eye.</p>
+
+  <p>This is why a sealed dark room is dark. The objects remain where they were, but there is no light for them to scatter.</p>
+</section>
+
+<section>
+  <h3>Two things light does reliably</h3>
+
+  <p>First, light carries energy. That is why standing in sunlight warms you, why a magnifying glass can set paper alight, and why plants can live on nothing but light and air and water.</p>
+
+  <p>Second, light travels in straight lines. Shadows have sharp edges because light cannot bend around a corner to fill them in. You cannot see around a bend in a corridor for the same reason.</p>
+
+  <p>Because light goes straight, its path can be drawn as a straight line with an arrow showing the direction of travel. Such a line is called a <span class="term">ray</span>. A ray is a record of the path light has taken, rather than a physical object.</p>
+</section>
+
+<section>
+  <h3>Where light changes speed, it changes direction</h3>
+
+  <p>Light travels fastest through empty space. Through glass or water it travels more slowly, because it is interacting with the atoms it passes.</p>
+
+  <p>When light meets the boundary between air and glass at an angle, one side of the beam reaches the glass before the other side does. That side slows down first. The beam pivots, slightly, the way a trolley pivots if one wheel hits gravel before the other.</p>
+
+  <p>That change of direction is called <span class="term">refraction</span>. It happens at the boundary rather than inside the material, and it is the reason a straw in a glass of water appears broken at the surface. The light coming from the underwater part of the straw bends as it leaves the water, so it reaches your eye from a different direction than it would have in air alone.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 236" role="img" aria-label="A ray of light travelling from air into glass, bending towards the normal at the boundary.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <rect x="40" y="105" width="340" height="80" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+        <line x1="40" y1="105" x2="380" y2="105" stroke="currentColor" stroke-width="1.4"/>
+        <line x1="210" y1="30" x2="210" y2="196" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.55"/>
+        <polyline points="113.0,49.0 210.0,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="166.4,79.8 158.3,79.0 161.6,73.3" fill="currentColor" stroke="none"/>
+        <polyline points="210.0,105.0 265.4,183.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="240.5,148.1 233.5,144.0 238.9,140.2" fill="currentColor" stroke="none"/>
+        <polyline points="210.0,105.0 293.1,153.0" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.5"/>
+        <text x="52" y="60">air</text>
+        <text x="52" y="150">glass</text>
+        <text x="216" y="26">the normal</text>
+        <text x="268" y="92">60&#176;</text>
+        <text x="224" y="150">35&#176;</text>
+        <text x="150" y="214" opacity="0.6">the dashed line is the path it would</text>
+        <text x="150" y="228" opacity="0.6">have taken if the glass were not there</text>
+      </g>
+    </svg>
+    <figcaption>Light entering glass at 60 degrees to the normal leaves that boundary at about 35 degrees. Glass slows light to about two thirds of its speed in air, and the change of direction is correspondingly large. Coming back out the other side, it bends away from the normal by the same amount.</figcaption>
+  </figure>
+
+  <p>Not all colours slow down by the same amount. Violet light is slowed most, so it bends most. Red light is slowed least, so it bends least. White light contains all of them, so sending white light through glass at an angle fans the colours apart. A raindrop does exactly that, several million times at once.</p>
+</section>
+
+<section>
+  <h3>A lens is a shaped piece of glass</h3>
+
+  <p>The amount of bending depends on the angle at which the light meets the surface. Shaping the surface therefore controls where the light goes.</p>
+
+  <p>A lens is a piece of transparent material curved so that every ray passing through it is bent by a chosen amount. Light refracts twice in a lens: once on entering the glass, and again on leaving it.</p>
+
+  <p>There are two shapes, and they do opposite things.</p>
+
+  <p>A <span class="term">convex</span> lens is fatter in the middle. It bends all the rays inward, so a beam of parallel rays is brought together at a point. Bringing rays together is called <span class="term">converging</span>.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 216" role="img" aria-label="Parallel rays entering a convex lens, bending inwards at the first surface and further inwards at the second, then meeting at a focus.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <path d="M144.0 141.0 L143.6 140.5 L143.3 140.0 L142.9 139.5 L142.6 139.0 L142.2 138.5 L141.9 138.0 L141.6 137.5 L141.2 137.0 L140.9 136.5 L140.6 136.0 L140.3 135.5 L140.0 135.0 L139.8 134.5 L139.5 134.0 L139.2 133.5 L138.9 133.0 L138.7 132.5 L138.4 132.0 L138.2 131.5 L137.9 131.0 L137.7 130.5 L137.5 130.0 L137.2 129.5 L137.0 129.0 L136.8 128.5 L136.6 128.0 L136.4 127.5 L136.2 127.0 L136.0 126.5 L135.8 126.0 L135.6 125.5 L135.4 125.0 L135.3 124.5 L135.1 124.0 L134.9 123.5 L134.8 123.0 L134.6 122.5 L134.5 122.0 L134.3 121.5 L134.2 121.0 L134.0 120.5 L133.9 120.0 L133.8 119.5 L133.7 119.0 L133.5 118.5 L133.4 118.0 L133.3 117.5 L133.2 117.0 L133.1 116.5 L133.0 116.0 L132.9 115.5 L132.8 115.0 L132.8 114.5 L132.7 114.0 L132.6 113.5 L132.5 113.0 L132.5 112.5 L132.4 112.0 L132.4 111.5 L132.3 111.0 L132.3 110.5 L132.2 110.0 L132.2 109.5 L132.1 109.0 L132.1 108.5 L132.1 108.0 L132.1 107.5 L132.0 107.0 L132.0 106.5 L132.0 106.0 L132.0 105.5 L132.0 105.0 L132.0 104.5 L132.0 104.0 L132.0 103.5 L132.0 103.0 L132.1 102.5 L132.1 102.0 L132.1 101.5 L132.1 101.0 L132.2 100.5 L132.2 100.0 L132.3 99.5 L132.3 99.0 L132.4 98.5 L132.4 98.0 L132.5 97.5 L132.5 97.0 L132.6 96.5 L132.7 96.0 L132.8 95.5 L132.8 95.0 L132.9 94.5 L133.0 94.0 L133.1 93.5 L133.2 93.0 L133.3 92.5 L133.4 92.0 L133.5 91.5 L133.7 91.0 L133.8 90.5 L133.9 90.0 L134.0 89.5 L134.2 89.0 L134.3 88.5 L134.5 88.0 L134.6 87.5 L134.8 87.0 L134.9 86.5 L135.1 86.0 L135.3 85.5 L135.4 85.0 L135.6 84.5 L135.8 84.0 L136.0 83.5 L136.2 83.0 L136.4 82.5 L136.6 82.0 L136.8 81.5 L137.0 81.0 L137.2 80.5 L137.5 80.0 L137.7 79.5 L137.9 79.0 L138.2 78.5 L138.4 78.0 L138.7 77.5 L138.9 77.0 L139.2 76.5 L139.5 76.0 L139.8 75.5 L140.0 75.0 L140.3 74.5 L140.6 74.0 L140.9 73.5 L141.2 73.0 L141.6 72.5 L141.9 72.0 L142.2 71.5 L142.6 71.0 L142.9 70.5 L143.3 70.0 L143.6 69.5 L144.0 69.0 L156.0 69.0 L156.4 69.5 L156.7 70.0 L157.1 70.5 L157.4 71.0 L157.8 71.5 L158.1 72.0 L158.4 72.5 L158.8 73.0 L159.1 73.5 L159.4 74.0 L159.7 74.5 L160.0 75.0 L160.2 75.5 L160.5 76.0 L160.8 76.5 L161.1 77.0 L161.3 77.5 L161.6 78.0 L161.8 78.5 L162.1 79.0 L162.3 79.5 L162.5 80.0 L162.8 80.5 L163.0 81.0 L163.2 81.5 L163.4 82.0 L163.6 82.5 L163.8 83.0 L164.0 83.5 L164.2 84.0 L164.4 84.5 L164.6 85.0 L164.7 85.5 L164.9 86.0 L165.1 86.5 L165.2 87.0 L165.4 87.5 L165.5 88.0 L165.7 88.5 L165.8 89.0 L166.0 89.5 L166.1 90.0 L166.2 90.5 L166.3 91.0 L166.5 91.5 L166.6 92.0 L166.7 92.5 L166.8 93.0 L166.9 93.5 L167.0 94.0 L167.1 94.5 L167.2 95.0 L167.2 95.5 L167.3 96.0 L167.4 96.5 L167.5 97.0 L167.5 97.5 L167.6 98.0 L167.6 98.5 L167.7 99.0 L167.7 99.5 L167.8 100.0 L167.8 100.5 L167.9 101.0 L167.9 101.5 L167.9 102.0 L167.9 102.5 L168.0 103.0 L168.0 103.5 L168.0 104.0 L168.0 104.5 L168.0 105.0 L168.0 105.5 L168.0 106.0 L168.0 106.5 L168.0 107.0 L167.9 107.5 L167.9 108.0 L167.9 108.5 L167.9 109.0 L167.8 109.5 L167.8 110.0 L167.7 110.5 L167.7 111.0 L167.6 111.5 L167.6 112.0 L167.5 112.5 L167.5 113.0 L167.4 113.5 L167.3 114.0 L167.2 114.5 L167.2 115.0 L167.1 115.5 L167.0 116.0 L166.9 116.5 L166.8 117.0 L166.7 117.5 L166.6 118.0 L166.5 118.5 L166.3 119.0 L166.2 119.5 L166.1 120.0 L166.0 120.5 L165.8 121.0 L165.7 121.5 L165.5 122.0 L165.4 122.5 L165.2 123.0 L165.1 123.5 L164.9 124.0 L164.7 124.5 L164.6 125.0 L164.4 125.5 L164.2 126.0 L164.0 126.5 L163.8 127.0 L163.6 127.5 L163.4 128.0 L163.2 128.5 L163.0 129.0 L162.8 129.5 L162.5 130.0 L162.3 130.5 L162.1 131.0 L161.8 131.5 L161.6 132.0 L161.3 132.5 L161.1 133.0 L160.8 133.5 L160.5 134.0 L160.2 134.5 L160.0 135.0 L159.7 135.5 L159.4 136.0 L159.1 136.5 L158.8 137.0 L158.4 137.5 L158.1 138.0 L157.8 138.5 L157.4 139.0 L157.1 139.5 L156.7 140.0 L156.4 140.5 L156.0 141.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <polyline points="20.0,83.0 136.2,83.0 165.2,86.7 210.9,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="83.9,83.0 76.5,86.3 76.5,79.7" fill="currentColor" stroke="none"/>
+        <polygon points="190.3,96.8 182.2,97.1 184.7,91.0" fill="currentColor" stroke="none"/>
+        <polyline points="20.0,105.0 132.0,105.0 168.0,105.0 210.9,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="81.6,105.0 74.2,108.3 74.2,101.7" fill="currentColor" stroke="none"/>
+        <polygon points="191.6,105.0 184.2,108.3 184.2,101.7" fill="currentColor" stroke="none"/>
+        <polyline points="20.0,127.0 136.2,127.0 165.2,123.3 210.9,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="83.9,127.0 76.5,130.3 76.5,123.7" fill="currentColor" stroke="none"/>
+        <polygon points="190.3,113.2 184.7,119.0 182.2,112.9" fill="currentColor" stroke="none"/>
+        <circle cx="210.9" cy="105.0" r="3.2" fill="currentColor"/>
+        <text x="20" y="32">convex lens: thicker in the middle</text>
+        <text x="218.9" y="95.0">the rays meet here</text>
+        <text x="96" y="200">bends inwards</text>
+        <text x="186" y="200">bends inwards again,</text>
+        <text x="186" y="212">more sharply</text>
+        <g stroke="currentColor" stroke-width="0.7" fill="none" opacity="0.7">
+          <path d="M132 190 L137 136"/>
+          <path d="M210 190 L166 134"/>
+        </g>
+      </g>
+    </svg>
+    <figcaption>A convex lens. Each ray bends inwards on entering the glass, and bends inwards again, more sharply, on leaving it. The second surface does most of the work, because the ray meets it at a steeper angle. The paths here are calculated for glass rather than sketched.</figcaption>
+  </figure>
+
+  <p>A <span class="term">concave</span> lens is thinner in the middle. It bends all the rays outward, so a beam of parallel rays spreads apart. Spreading rays apart is called <span class="term">diverging</span>.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 216" role="img" aria-label="Parallel rays entering a concave lens, bending outwards at the first surface and further outwards at the second.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <path d="M130.7 145.0 L131.2 144.5 L131.6 144.0 L132.0 143.5 L132.4 143.0 L132.8 142.5 L133.2 142.0 L133.6 141.5 L134.0 141.0 L134.4 140.5 L134.7 140.0 L135.1 139.5 L135.4 139.0 L135.8 138.5 L136.1 138.0 L136.4 137.5 L136.8 137.0 L137.1 136.5 L137.4 136.0 L137.7 135.5 L138.0 135.0 L138.2 134.5 L138.5 134.0 L138.8 133.5 L139.1 133.0 L139.3 132.5 L139.6 132.0 L139.8 131.5 L140.1 131.0 L140.3 130.5 L140.5 130.0 L140.8 129.5 L141.0 129.0 L141.2 128.5 L141.4 128.0 L141.6 127.5 L141.8 127.0 L142.0 126.5 L142.2 126.0 L142.4 125.5 L142.6 125.0 L142.7 124.5 L142.9 124.0 L143.1 123.5 L143.2 123.0 L143.4 122.5 L143.5 122.0 L143.7 121.5 L143.8 121.0 L144.0 120.5 L144.1 120.0 L144.2 119.5 L144.3 119.0 L144.5 118.5 L144.6 118.0 L144.7 117.5 L144.8 117.0 L144.9 116.5 L145.0 116.0 L145.1 115.5 L145.2 115.0 L145.2 114.5 L145.3 114.0 L145.4 113.5 L145.5 113.0 L145.5 112.5 L145.6 112.0 L145.6 111.5 L145.7 111.0 L145.7 110.5 L145.8 110.0 L145.8 109.5 L145.9 109.0 L145.9 108.5 L145.9 108.0 L145.9 107.5 L146.0 107.0 L146.0 106.5 L146.0 106.0 L146.0 105.5 L146.0 105.0 L146.0 104.5 L146.0 104.0 L146.0 103.5 L146.0 103.0 L145.9 102.5 L145.9 102.0 L145.9 101.5 L145.9 101.0 L145.8 100.5 L145.8 100.0 L145.7 99.5 L145.7 99.0 L145.6 98.5 L145.6 98.0 L145.5 97.5 L145.5 97.0 L145.4 96.5 L145.3 96.0 L145.2 95.5 L145.2 95.0 L145.1 94.5 L145.0 94.0 L144.9 93.5 L144.8 93.0 L144.7 92.5 L144.6 92.0 L144.5 91.5 L144.3 91.0 L144.2 90.5 L144.1 90.0 L144.0 89.5 L143.8 89.0 L143.7 88.5 L143.5 88.0 L143.4 87.5 L143.2 87.0 L143.1 86.5 L142.9 86.0 L142.7 85.5 L142.6 85.0 L142.4 84.5 L142.2 84.0 L142.0 83.5 L141.8 83.0 L141.6 82.5 L141.4 82.0 L141.2 81.5 L141.0 81.0 L140.8 80.5 L140.5 80.0 L140.3 79.5 L140.1 79.0 L139.8 78.5 L139.6 78.0 L139.3 77.5 L139.1 77.0 L138.8 76.5 L138.5 76.0 L138.2 75.5 L138.0 75.0 L137.7 74.5 L137.4 74.0 L137.1 73.5 L136.8 73.0 L136.4 72.5 L136.1 72.0 L135.8 71.5 L135.4 71.0 L135.1 70.5 L134.7 70.0 L134.4 69.5 L134.0 69.0 L133.6 68.5 L133.2 68.0 L132.8 67.5 L132.4 67.0 L132.0 66.5 L131.6 66.0 L131.2 65.5 L130.7 65.0 L169.3 65.0 L168.8 65.5 L168.4 66.0 L168.0 66.5 L167.6 67.0 L167.2 67.5 L166.8 68.0 L166.4 68.5 L166.0 69.0 L165.6 69.5 L165.3 70.0 L164.9 70.5 L164.6 71.0 L164.2 71.5 L163.9 72.0 L163.6 72.5 L163.2 73.0 L162.9 73.5 L162.6 74.0 L162.3 74.5 L162.0 75.0 L161.8 75.5 L161.5 76.0 L161.2 76.5 L160.9 77.0 L160.7 77.5 L160.4 78.0 L160.2 78.5 L159.9 79.0 L159.7 79.5 L159.5 80.0 L159.2 80.5 L159.0 81.0 L158.8 81.5 L158.6 82.0 L158.4 82.5 L158.2 83.0 L158.0 83.5 L157.8 84.0 L157.6 84.5 L157.4 85.0 L157.3 85.5 L157.1 86.0 L156.9 86.5 L156.8 87.0 L156.6 87.5 L156.5 88.0 L156.3 88.5 L156.2 89.0 L156.0 89.5 L155.9 90.0 L155.8 90.5 L155.7 91.0 L155.5 91.5 L155.4 92.0 L155.3 92.5 L155.2 93.0 L155.1 93.5 L155.0 94.0 L154.9 94.5 L154.8 95.0 L154.8 95.5 L154.7 96.0 L154.6 96.5 L154.5 97.0 L154.5 97.5 L154.4 98.0 L154.4 98.5 L154.3 99.0 L154.3 99.5 L154.2 100.0 L154.2 100.5 L154.1 101.0 L154.1 101.5 L154.1 102.0 L154.1 102.5 L154.0 103.0 L154.0 103.5 L154.0 104.0 L154.0 104.5 L154.0 105.0 L154.0 105.5 L154.0 106.0 L154.0 106.5 L154.0 107.0 L154.1 107.5 L154.1 108.0 L154.1 108.5 L154.1 109.0 L154.2 109.5 L154.2 110.0 L154.3 110.5 L154.3 111.0 L154.4 111.5 L154.4 112.0 L154.5 112.5 L154.5 113.0 L154.6 113.5 L154.7 114.0 L154.8 114.5 L154.8 115.0 L154.9 115.5 L155.0 116.0 L155.1 116.5 L155.2 117.0 L155.3 117.5 L155.4 118.0 L155.5 118.5 L155.7 119.0 L155.8 119.5 L155.9 120.0 L156.0 120.5 L156.2 121.0 L156.3 121.5 L156.5 122.0 L156.6 122.5 L156.8 123.0 L156.9 123.5 L157.1 124.0 L157.3 124.5 L157.4 125.0 L157.6 125.5 L157.8 126.0 L158.0 126.5 L158.2 127.0 L158.4 127.5 L158.6 128.0 L158.8 128.5 L159.0 129.0 L159.2 129.5 L159.5 130.0 L159.7 130.5 L159.9 131.0 L160.2 131.5 L160.4 132.0 L160.7 132.5 L160.9 133.0 L161.2 133.5 L161.5 134.0 L161.8 134.5 L162.0 135.0 L162.3 135.5 L162.6 136.0 L162.9 136.5 L163.2 137.0 L163.6 137.5 L163.9 138.0 L164.2 138.5 L164.6 139.0 L164.9 139.5 L165.3 140.0 L165.6 140.5 L166.0 141.0 L166.4 141.5 L166.8 142.0 L167.2 142.5 L167.6 143.0 L168.0 143.5 L168.4 144.0 L168.8 144.5 L169.3 145.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <polyline points="20.0,83.0 141.8,83.0 159.1,80.8 392.0,-38.6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="87.0,83.0 79.6,86.3 79.6,79.7" fill="currentColor" stroke="none"/>
+        <polygon points="287.2,15.1 282.2,21.4 279.1,15.5" fill="currentColor" stroke="none"/>
+        <polyline points="20.0,105.0 146.0,105.0 154.0,105.0 392.0,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="89.3,105.0 81.9,108.3 81.9,101.7" fill="currentColor" stroke="none"/>
+        <polygon points="284.9,105.0 277.5,108.3 277.5,101.7" fill="currentColor" stroke="none"/>
+        <polyline points="20.0,127.0 141.8,127.0 159.1,129.2 392.0,248.6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="87.0,127.0 79.6,130.3 79.6,123.7" fill="currentColor" stroke="none"/>
+        <polygon points="287.2,194.9 279.1,194.5 282.2,188.6" fill="currentColor" stroke="none"/>
+        <text x="20" y="32">concave lens: thinner in the middle</text>
+        <text x="258" y="36">the rays spread apart</text>
+        <text x="18" y="196">bends outwards</text>
+        <text x="18" y="210">and outwards again</text>
+        <g stroke="currentColor" stroke-width="0.7" fill="none" opacity="0.7">
+          <path d="M112 192 L142 146"/>
+          <path d="M116 206 L156 150"/>
+        </g>
+      </g>
+    </svg>
+    <figcaption>A concave lens. Each ray bends outwards on entering and outwards again, more sharply, on leaving, so the rays leave further apart than they arrived.</figcaption>
+  </figure>
+
+</section>
+
+<section>
+  <h3>How a lens makes a picture</h3>
+
+  <p>Take a convex lens and hold it near a window, with a sheet of paper behind it. Move the paper back and forth, and at one particular distance a picture of the outside world appears on the paper, with the trees and the sky in their correct positions.</p>
+
+  <p>It happens because every point on the tree outside sends rays in all directions, and some of them hit the lens. The lens brings all the rays from that one point back together at one point on the paper. Do that for every point on the tree at once, and you have rebuilt the tree on the paper.</p>
+
+  <p>The picture is upside down, because rays from the top of the tree cross over on their way through and arrive at the bottom. This follows from straight rays passing through a single lens.</p>
+
+  <p>An image like this is described using three pairs of words:</p>
+
+  <ul>
+    <li><span class="term">Upright or inverted.</span> The right way up, or upside down.</li>
+    <li><span class="term">Magnified or diminished.</span> Bigger than the real thing, or smaller.</li>
+    <li><span class="term">Bright or dim.</span> How much of the available light the lens has gathered.</li>
+  </ul>
+</section>
+
+<section>
+  <h3>The eye does this, constantly</h3>
+
+  <p>Your eye is a convex lens with a screen behind it.</p>
+
+  <p>Light enters through the clear front surface, the <span class="term">cornea</span>, which does most of the bending. It passes through the <span class="term">lens</span> just behind, which does the fine adjustment. The two together bring the light to a focus on the <span class="term">retina</span>, a layer of light-sensing cells lining the back of the eyeball.</p>
+
+  <p>There is therefore a small, upside down image of the world on the retina of each eye. The brain processes it the right way up.</p>
+
+  <p>The lens in your eye can change shape, pulled thinner or allowed to thicken by a ring of muscle. That is how you can look at a page and then out of the window and have both be sharp. The lens is refocusing each time, in well under a second.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 212" role="img" aria-label="Parallel rays entering an eye, bending inwards at the cornea, more at the front of the lens and more again at its back, meeting on the retina.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <circle cx="165.0" cy="105.0" r="66.0" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M107.6 133.0 L107.2 132.5 L106.9 132.0 L106.6 131.5 L106.3 131.0 L106.0 130.5 L105.7 130.0 L105.4 129.5 L105.1 129.0 L104.9 128.5 L104.6 128.0 L104.3 127.5 L104.1 127.0 L103.9 126.5 L103.6 126.0 L103.4 125.5 L103.2 125.0 L103.0 124.5 L102.8 124.0 L102.5 123.5 L102.4 123.0 L102.2 122.5 L102.0 122.0 L101.8 121.5 L101.6 121.0 L101.5 120.5 L101.3 120.0 L101.1 119.5 L101.0 119.0 L100.9 118.5 L100.7 118.0 L100.6 117.5 L100.5 117.0 L100.3 116.5 L100.2 116.0 L100.1 115.5 L100.0 115.0 L99.9 114.5 L99.8 114.0 L99.7 113.5 L99.6 113.0 L99.6 112.5 L99.5 112.0 L99.4 111.5 L99.4 111.0 L99.3 110.5 L99.3 110.0 L99.2 109.5 L99.2 109.0 L99.1 108.5 L99.1 108.0 L99.1 107.5 L99.0 107.0 L99.0 106.5 L99.0 106.0 L99.0 105.5 L99.0 105.0 L99.0 104.5 L99.0 104.0 L99.0 103.5 L99.0 103.0 L99.1 102.5 L99.1 102.0 L99.1 101.5 L99.2 101.0 L99.2 100.5 L99.3 100.0 L99.3 99.5 L99.4 99.0 L99.4 98.5 L99.5 98.0 L99.6 97.5 L99.6 97.0 L99.7 96.5 L99.8 96.0 L99.9 95.5 L100.0 95.0 L100.1 94.5 L100.2 94.0 L100.3 93.5 L100.5 93.0 L100.6 92.5 L100.7 92.0 L100.9 91.5 L101.0 91.0 L101.1 90.5 L101.3 90.0 L101.5 89.5 L101.6 89.0 L101.8 88.5 L102.0 88.0 L102.2 87.5 L102.4 87.0 L102.5 86.5 L102.8 86.0 L103.0 85.5 L103.2 85.0 L103.4 84.5 L103.6 84.0 L103.9 83.5 L104.1 83.0 L104.3 82.5 L104.6 82.0 L104.9 81.5 L105.1 81.0 L105.4 80.5 L105.7 80.0 L106.0 79.5 L106.3 79.0 L106.6 78.5 L106.9 78.0 L107.2 77.5 L107.6 77.0" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M128.6 133.0 L128.2 132.5 L127.9 132.0 L127.6 131.5 L127.3 131.0 L127.0 130.5 L126.7 130.0 L126.4 129.5 L126.1 129.0 L125.9 128.5 L125.6 128.0 L125.3 127.5 L125.1 127.0 L124.9 126.5 L124.6 126.0 L124.4 125.5 L124.2 125.0 L124.0 124.5 L123.8 124.0 L123.5 123.5 L123.4 123.0 L123.2 122.5 L123.0 122.0 L122.8 121.5 L122.6 121.0 L122.5 120.5 L122.3 120.0 L122.1 119.5 L122.0 119.0 L121.9 118.5 L121.7 118.0 L121.6 117.5 L121.5 117.0 L121.3 116.5 L121.2 116.0 L121.1 115.5 L121.0 115.0 L120.9 114.5 L120.8 114.0 L120.7 113.5 L120.6 113.0 L120.6 112.5 L120.5 112.0 L120.4 111.5 L120.4 111.0 L120.3 110.5 L120.3 110.0 L120.2 109.5 L120.2 109.0 L120.1 108.5 L120.1 108.0 L120.1 107.5 L120.0 107.0 L120.0 106.5 L120.0 106.0 L120.0 105.5 L120.0 105.0 L120.0 104.5 L120.0 104.0 L120.0 103.5 L120.0 103.0 L120.1 102.5 L120.1 102.0 L120.1 101.5 L120.2 101.0 L120.2 100.5 L120.3 100.0 L120.3 99.5 L120.4 99.0 L120.4 98.5 L120.5 98.0 L120.6 97.5 L120.6 97.0 L120.7 96.5 L120.8 96.0 L120.9 95.5 L121.0 95.0 L121.1 94.5 L121.2 94.0 L121.3 93.5 L121.5 93.0 L121.6 92.5 L121.7 92.0 L121.9 91.5 L122.0 91.0 L122.1 90.5 L122.3 90.0 L122.5 89.5 L122.6 89.0 L122.8 88.5 L123.0 88.0 L123.2 87.5 L123.4 87.0 L123.5 86.5 L123.8 86.0 L124.0 85.5 L124.2 85.0 L124.4 84.5 L124.6 84.0 L124.9 83.5 L125.1 83.0 L125.3 82.5 L125.6 82.0 L125.9 81.5 L126.1 81.0 L126.4 80.5 L126.7 80.0 L127.0 79.5 L127.3 79.0 L127.6 78.5 L127.9 78.0 L128.2 77.5 L128.6 77.0 L131.4 77.0 L131.8 77.5 L132.1 78.0 L132.4 78.5 L132.7 79.0 L133.0 79.5 L133.3 80.0 L133.6 80.5 L133.9 81.0 L134.1 81.5 L134.4 82.0 L134.7 82.5 L134.9 83.0 L135.1 83.5 L135.4 84.0 L135.6 84.5 L135.8 85.0 L136.0 85.5 L136.2 86.0 L136.5 86.5 L136.6 87.0 L136.8 87.5 L137.0 88.0 L137.2 88.5 L137.4 89.0 L137.5 89.5 L137.7 90.0 L137.9 90.5 L138.0 91.0 L138.1 91.5 L138.3 92.0 L138.4 92.5 L138.5 93.0 L138.7 93.5 L138.8 94.0 L138.9 94.5 L139.0 95.0 L139.1 95.5 L139.2 96.0 L139.3 96.5 L139.4 97.0 L139.4 97.5 L139.5 98.0 L139.6 98.5 L139.6 99.0 L139.7 99.5 L139.7 100.0 L139.8 100.5 L139.8 101.0 L139.9 101.5 L139.9 102.0 L139.9 102.5 L140.0 103.0 L140.0 103.5 L140.0 104.0 L140.0 104.5 L140.0 105.0 L140.0 105.5 L140.0 106.0 L140.0 106.5 L140.0 107.0 L139.9 107.5 L139.9 108.0 L139.9 108.5 L139.8 109.0 L139.8 109.5 L139.7 110.0 L139.7 110.5 L139.6 111.0 L139.6 111.5 L139.5 112.0 L139.4 112.5 L139.4 113.0 L139.3 113.5 L139.2 114.0 L139.1 114.5 L139.0 115.0 L138.9 115.5 L138.8 116.0 L138.7 116.5 L138.5 117.0 L138.4 117.5 L138.3 118.0 L138.1 118.5 L138.0 119.0 L137.9 119.5 L137.7 120.0 L137.5 120.5 L137.4 121.0 L137.2 121.5 L137.0 122.0 L136.8 122.5 L136.6 123.0 L136.5 123.5 L136.2 124.0 L136.0 124.5 L135.8 125.0 L135.6 125.5 L135.4 126.0 L135.1 126.5 L134.9 127.0 L134.7 127.5 L134.4 128.0 L134.1 128.5 L133.9 129.0 L133.6 129.5 L133.3 130.0 L133.0 130.5 L132.7 131.0 L132.4 131.5 L132.1 132.0 L131.8 132.5 L131.4 133.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <polyline points="20.0,83.0 104.1,83.0 124.0,85.4 136.7,87.2 229.0,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="66.3,83.0 58.9,86.3 58.9,79.7" fill="currentColor" stroke="none"/>
+        <polygon points="187.5,97.0 179.6,98.9 180.9,92.4" fill="currentColor" stroke="none"/>
+        <polyline points="20.0,105.0 229.0,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="134.9,105.0 127.6,108.3 127.6,101.7" fill="currentColor" stroke="none"/>
+        <polyline points="20.0,127.0 104.1,127.0 124.0,124.6 136.7,122.8 229.0,105.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="66.3,127.0 58.9,130.3 58.9,123.7" fill="currentColor" stroke="none"/>
+        <polygon points="187.5,113.0 180.9,117.6 179.6,111.1" fill="currentColor" stroke="none"/>
+        <circle cx="229.0" cy="105.0" r="3" fill="currentColor"/>
+        <text x="14" y="36">light arriving from</text>
+        <text x="14" y="50">a distant object</text>
+        <text x="88" y="196">cornea</text>
+        <text x="150" y="196">lens</text>
+        <text x="240" y="100">retina</text>
+        <text x="240" y="116">the rays meet here</text>
+        <g stroke="currentColor" stroke-width="0.7" fill="none" opacity="0.75">
+          <path d="M104 186 L101 144"/>
+          <path d="M160 186 L134 150"/>
+          <path d="M236 104 L232 104"/>
+        </g>
+      </g>
+    </svg>
+    <figcaption>An eye in cross section, with light arriving from something far away, so the rays reach it parallel. The cornea bends them inwards, the front of the lens bends them further, and the back of the lens further again, so that they meet on the retina.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>When the focus lands in the wrong place</h3>
+
+  <p>All of that depends on the picture forming exactly on the retina. A few millimetres out in either direction and the image is blurred, because the rays have not finished converging yet, or have converged and started to spread again.</p>
+
+  <p>Two common things cause this, and both are about shape rather than damage.</p>
+
+  <p><span class="term">Short sight.</span> The eyeball is slightly too long, or the lens bends light slightly too strongly. The light converges in front of the retina. Close things are fine, because light from nearby objects needs more bending anyway. Distant things are blurred.</p>
+
+  <p>The fix is to spread the light out a little before it enters the eye, so that the eye's own over-strong focusing lands in the right place. Spreading light out is what a concave lens does. So short sight is corrected with a concave lens, thinner in the middle.</p>
+
+  <p><span class="term">Long sight.</span> The opposite. The eyeball is slightly too short, or the lens does not bend light strongly enough. The light would come to a focus behind the retina. Distant things are fine, close things are blurred, and reading becomes tiring.</p>
+
+  <p>The fix is to start the converging early, before the light reaches the eye, which is what a convex lens does. So long sight is corrected with a convex lens, fatter in the middle.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 330" role="img" aria-label="Short sight: the rays meet in front of the retina, and the same eye corrected by a concave lens so they meet on it.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <text x="14" y="16">Short sight, uncorrected: the eyeball is too long</text>
+        <ellipse cx="182.0" cy="83.0" rx="83.0" ry="62.0" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M106.3 109.0 L106.0 108.5 L105.7 108.0 L105.4 107.5 L105.1 107.0 L104.9 106.5 L104.6 106.0 L104.3 105.5 L104.1 105.0 L103.9 104.5 L103.6 104.0 L103.4 103.5 L103.2 103.0 L103.0 102.5 L102.8 102.0 L102.5 101.5 L102.4 101.0 L102.2 100.5 L102.0 100.0 L101.8 99.5 L101.6 99.0 L101.5 98.5 L101.3 98.0 L101.1 97.5 L101.0 97.0 L100.9 96.5 L100.7 96.0 L100.6 95.5 L100.5 95.0 L100.3 94.5 L100.2 94.0 L100.1 93.5 L100.0 93.0 L99.9 92.5 L99.8 92.0 L99.7 91.5 L99.6 91.0 L99.6 90.5 L99.5 90.0 L99.4 89.5 L99.4 89.0 L99.3 88.5 L99.3 88.0 L99.2 87.5 L99.2 87.0 L99.1 86.5 L99.1 86.0 L99.1 85.5 L99.0 85.0 L99.0 84.5 L99.0 84.0 L99.0 83.5 L99.0 83.0 L99.0 82.5 L99.0 82.0 L99.0 81.5 L99.0 81.0 L99.1 80.5 L99.1 80.0 L99.1 79.5 L99.2 79.0 L99.2 78.5 L99.3 78.0 L99.3 77.5 L99.4 77.0 L99.4 76.5 L99.5 76.0 L99.6 75.5 L99.6 75.0 L99.7 74.5 L99.8 74.0 L99.9 73.5 L100.0 73.0 L100.1 72.5 L100.2 72.0 L100.3 71.5 L100.5 71.0 L100.6 70.5 L100.7 70.0 L100.9 69.5 L101.0 69.0 L101.1 68.5 L101.3 68.0 L101.5 67.5 L101.6 67.0 L101.8 66.5 L102.0 66.0 L102.2 65.5 L102.4 65.0 L102.5 64.5 L102.8 64.0 L103.0 63.5 L103.2 63.0 L103.4 62.5 L103.6 62.0 L103.9 61.5 L104.1 61.0 L104.3 60.5 L104.6 60.0 L104.9 59.5 L105.1 59.0 L105.4 58.5 L105.7 58.0 L106.0 57.5 L106.3 57.0" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M127.3 109.0 L127.0 108.5 L126.7 108.0 L126.4 107.5 L126.1 107.0 L125.9 106.5 L125.6 106.0 L125.3 105.5 L125.1 105.0 L124.9 104.5 L124.6 104.0 L124.4 103.5 L124.2 103.0 L124.0 102.5 L123.8 102.0 L123.5 101.5 L123.4 101.0 L123.2 100.5 L123.0 100.0 L122.8 99.5 L122.6 99.0 L122.5 98.5 L122.3 98.0 L122.1 97.5 L122.0 97.0 L121.9 96.5 L121.7 96.0 L121.6 95.5 L121.5 95.0 L121.3 94.5 L121.2 94.0 L121.1 93.5 L121.0 93.0 L120.9 92.5 L120.8 92.0 L120.7 91.5 L120.6 91.0 L120.6 90.5 L120.5 90.0 L120.4 89.5 L120.4 89.0 L120.3 88.5 L120.3 88.0 L120.2 87.5 L120.2 87.0 L120.1 86.5 L120.1 86.0 L120.1 85.5 L120.0 85.0 L120.0 84.5 L120.0 84.0 L120.0 83.5 L120.0 83.0 L120.0 82.5 L120.0 82.0 L120.0 81.5 L120.0 81.0 L120.1 80.5 L120.1 80.0 L120.1 79.5 L120.2 79.0 L120.2 78.5 L120.3 78.0 L120.3 77.5 L120.4 77.0 L120.4 76.5 L120.5 76.0 L120.6 75.5 L120.6 75.0 L120.7 74.5 L120.8 74.0 L120.9 73.5 L121.0 73.0 L121.1 72.5 L121.2 72.0 L121.3 71.5 L121.5 71.0 L121.6 70.5 L121.7 70.0 L121.9 69.5 L122.0 69.0 L122.1 68.5 L122.3 68.0 L122.5 67.5 L122.6 67.0 L122.8 66.5 L123.0 66.0 L123.2 65.5 L123.4 65.0 L123.5 64.5 L123.8 64.0 L124.0 63.5 L124.2 63.0 L124.4 62.5 L124.6 62.0 L124.9 61.5 L125.1 61.0 L125.3 60.5 L125.6 60.0 L125.9 59.5 L126.1 59.0 L126.4 58.5 L126.7 58.0 L127.0 57.5 L127.3 57.0 L132.7 57.0 L133.0 57.5 L133.3 58.0 L133.6 58.5 L133.9 59.0 L134.1 59.5 L134.4 60.0 L134.7 60.5 L134.9 61.0 L135.1 61.5 L135.4 62.0 L135.6 62.5 L135.8 63.0 L136.0 63.5 L136.2 64.0 L136.5 64.5 L136.6 65.0 L136.8 65.5 L137.0 66.0 L137.2 66.5 L137.4 67.0 L137.5 67.5 L137.7 68.0 L137.9 68.5 L138.0 69.0 L138.1 69.5 L138.3 70.0 L138.4 70.5 L138.5 71.0 L138.7 71.5 L138.8 72.0 L138.9 72.5 L139.0 73.0 L139.1 73.5 L139.2 74.0 L139.3 74.5 L139.4 75.0 L139.4 75.5 L139.5 76.0 L139.6 76.5 L139.6 77.0 L139.7 77.5 L139.7 78.0 L139.8 78.5 L139.8 79.0 L139.9 79.5 L139.9 80.0 L139.9 80.5 L140.0 81.0 L140.0 81.5 L140.0 82.0 L140.0 82.5 L140.0 83.0 L140.0 83.5 L140.0 84.0 L140.0 84.5 L140.0 85.0 L139.9 85.5 L139.9 86.0 L139.9 86.5 L139.8 87.0 L139.8 87.5 L139.7 88.0 L139.7 88.5 L139.6 89.0 L139.6 89.5 L139.5 90.0 L139.4 90.5 L139.4 91.0 L139.3 91.5 L139.2 92.0 L139.1 92.5 L139.0 93.0 L138.9 93.5 L138.8 94.0 L138.7 94.5 L138.5 95.0 L138.4 95.5 L138.3 96.0 L138.1 96.5 L138.0 97.0 L137.9 97.5 L137.7 98.0 L137.5 98.5 L137.4 99.0 L137.2 99.5 L137.0 100.0 L136.8 100.5 L136.6 101.0 L136.5 101.5 L136.2 102.0 L136.0 102.5 L135.8 103.0 L135.6 103.5 L135.4 104.0 L135.1 104.5 L134.9 105.0 L134.7 105.5 L134.4 106.0 L134.1 106.5 L133.9 107.0 L133.6 107.5 L133.3 108.0 L133.0 108.5 L132.7 109.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <polyline points="14.0,61.0 104.1,61.0 124.0,63.4 136.7,65.2 265.0,90.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="63.6,61.0 56.2,64.3 56.2,57.7" fill="currentColor" stroke="none"/>
+        <polygon points="207.3,78.8 199.4,80.7 200.7,74.2" fill="currentColor" stroke="none"/>
+        <polyline points="14.0,83.0 265.0,83.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="152.1,83.0 144.7,86.3 144.7,79.7" fill="currentColor" stroke="none"/>
+        <polyline points="14.0,105.0 104.1,105.0 124.0,102.6 136.7,100.8 265.0,76.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="63.6,105.0 56.2,108.3 56.2,101.7" fill="currentColor" stroke="none"/>
+        <polygon points="207.3,87.2 200.7,91.8 199.4,85.3" fill="currentColor" stroke="none"/>
+        <circle cx="228.8" cy="83.0" r="2.8" fill="currentColor"/>
+        <text x="282" y="74">the rays meet here,</text>
+        <text x="282" y="88">in front of the retina,</text>
+        <text x="282" y="102">then spread again</text>
+
+        <text x="14" y="178">Short sight, corrected by a concave lens</text>
+        <ellipse cx="182.0" cy="245.0" rx="83.0" ry="62.0" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M106.3 271.0 L106.0 270.5 L105.7 270.0 L105.4 269.5 L105.1 269.0 L104.9 268.5 L104.6 268.0 L104.3 267.5 L104.1 267.0 L103.9 266.5 L103.6 266.0 L103.4 265.5 L103.2 265.0 L103.0 264.5 L102.8 264.0 L102.5 263.5 L102.4 263.0 L102.2 262.5 L102.0 262.0 L101.8 261.5 L101.6 261.0 L101.5 260.5 L101.3 260.0 L101.1 259.5 L101.0 259.0 L100.9 258.5 L100.7 258.0 L100.6 257.5 L100.5 257.0 L100.3 256.5 L100.2 256.0 L100.1 255.5 L100.0 255.0 L99.9 254.5 L99.8 254.0 L99.7 253.5 L99.6 253.0 L99.6 252.5 L99.5 252.0 L99.4 251.5 L99.4 251.0 L99.3 250.5 L99.3 250.0 L99.2 249.5 L99.2 249.0 L99.1 248.5 L99.1 248.0 L99.1 247.5 L99.0 247.0 L99.0 246.5 L99.0 246.0 L99.0 245.5 L99.0 245.0 L99.0 244.5 L99.0 244.0 L99.0 243.5 L99.0 243.0 L99.1 242.5 L99.1 242.0 L99.1 241.5 L99.2 241.0 L99.2 240.5 L99.3 240.0 L99.3 239.5 L99.4 239.0 L99.4 238.5 L99.5 238.0 L99.6 237.5 L99.6 237.0 L99.7 236.5 L99.8 236.0 L99.9 235.5 L100.0 235.0 L100.1 234.5 L100.2 234.0 L100.3 233.5 L100.5 233.0 L100.6 232.5 L100.7 232.0 L100.9 231.5 L101.0 231.0 L101.1 230.5 L101.3 230.0 L101.5 229.5 L101.6 229.0 L101.8 228.5 L102.0 228.0 L102.2 227.5 L102.4 227.0 L102.5 226.5 L102.8 226.0 L103.0 225.5 L103.2 225.0 L103.4 224.5 L103.6 224.0 L103.9 223.5 L104.1 223.0 L104.3 222.5 L104.6 222.0 L104.9 221.5 L105.1 221.0 L105.4 220.5 L105.7 220.0 L106.0 219.5 L106.3 219.0" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M127.3 271.0 L127.0 270.5 L126.7 270.0 L126.4 269.5 L126.1 269.0 L125.9 268.5 L125.6 268.0 L125.3 267.5 L125.1 267.0 L124.9 266.5 L124.6 266.0 L124.4 265.5 L124.2 265.0 L124.0 264.5 L123.8 264.0 L123.5 263.5 L123.4 263.0 L123.2 262.5 L123.0 262.0 L122.8 261.5 L122.6 261.0 L122.5 260.5 L122.3 260.0 L122.1 259.5 L122.0 259.0 L121.9 258.5 L121.7 258.0 L121.6 257.5 L121.5 257.0 L121.3 256.5 L121.2 256.0 L121.1 255.5 L121.0 255.0 L120.9 254.5 L120.8 254.0 L120.7 253.5 L120.6 253.0 L120.6 252.5 L120.5 252.0 L120.4 251.5 L120.4 251.0 L120.3 250.5 L120.3 250.0 L120.2 249.5 L120.2 249.0 L120.1 248.5 L120.1 248.0 L120.1 247.5 L120.0 247.0 L120.0 246.5 L120.0 246.0 L120.0 245.5 L120.0 245.0 L120.0 244.5 L120.0 244.0 L120.0 243.5 L120.0 243.0 L120.1 242.5 L120.1 242.0 L120.1 241.5 L120.2 241.0 L120.2 240.5 L120.3 240.0 L120.3 239.5 L120.4 239.0 L120.4 238.5 L120.5 238.0 L120.6 237.5 L120.6 237.0 L120.7 236.5 L120.8 236.0 L120.9 235.5 L121.0 235.0 L121.1 234.5 L121.2 234.0 L121.3 233.5 L121.5 233.0 L121.6 232.5 L121.7 232.0 L121.9 231.5 L122.0 231.0 L122.1 230.5 L122.3 230.0 L122.5 229.5 L122.6 229.0 L122.8 228.5 L123.0 228.0 L123.2 227.5 L123.4 227.0 L123.5 226.5 L123.8 226.0 L124.0 225.5 L124.2 225.0 L124.4 224.5 L124.6 224.0 L124.9 223.5 L125.1 223.0 L125.3 222.5 L125.6 222.0 L125.9 221.5 L126.1 221.0 L126.4 220.5 L126.7 220.0 L127.0 219.5 L127.3 219.0 L132.7 219.0 L133.0 219.5 L133.3 220.0 L133.6 220.5 L133.9 221.0 L134.1 221.5 L134.4 222.0 L134.7 222.5 L134.9 223.0 L135.1 223.5 L135.4 224.0 L135.6 224.5 L135.8 225.0 L136.0 225.5 L136.2 226.0 L136.5 226.5 L136.6 227.0 L136.8 227.5 L137.0 228.0 L137.2 228.5 L137.4 229.0 L137.5 229.5 L137.7 230.0 L137.9 230.5 L138.0 231.0 L138.1 231.5 L138.3 232.0 L138.4 232.5 L138.5 233.0 L138.7 233.5 L138.8 234.0 L138.9 234.5 L139.0 235.0 L139.1 235.5 L139.2 236.0 L139.3 236.5 L139.4 237.0 L139.4 237.5 L139.5 238.0 L139.6 238.5 L139.6 239.0 L139.7 239.5 L139.7 240.0 L139.8 240.5 L139.8 241.0 L139.9 241.5 L139.9 242.0 L139.9 242.5 L140.0 243.0 L140.0 243.5 L140.0 244.0 L140.0 244.5 L140.0 245.0 L140.0 245.5 L140.0 246.0 L140.0 246.5 L140.0 247.0 L139.9 247.5 L139.9 248.0 L139.9 248.5 L139.8 249.0 L139.8 249.5 L139.7 250.0 L139.7 250.5 L139.6 251.0 L139.6 251.5 L139.5 252.0 L139.4 252.5 L139.4 253.0 L139.3 253.5 L139.2 254.0 L139.1 254.5 L139.0 255.0 L138.9 255.5 L138.8 256.0 L138.7 256.5 L138.5 257.0 L138.4 257.5 L138.3 258.0 L138.1 258.5 L138.0 259.0 L137.9 259.5 L137.7 260.0 L137.5 260.5 L137.4 261.0 L137.2 261.5 L137.0 262.0 L136.8 262.5 L136.6 263.0 L136.5 263.5 L136.2 264.0 L136.0 264.5 L135.8 265.0 L135.6 265.5 L135.4 266.0 L135.1 266.5 L134.9 267.0 L134.7 267.5 L134.4 268.0 L134.1 268.5 L133.9 269.0 L133.6 269.5 L133.3 270.0 L133.0 270.5 L132.7 271.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M44.5 277.0 L44.7 276.5 L44.9 276.0 L45.0 275.5 L45.2 275.0 L45.4 274.5 L45.5 274.0 L45.7 273.5 L45.8 273.0 L46.0 272.5 L46.1 272.0 L46.3 271.5 L46.4 271.0 L46.6 270.5 L46.7 270.0 L46.8 269.5 L47.0 269.0 L47.1 268.5 L47.2 268.0 L47.3 267.5 L47.4 267.0 L47.6 266.5 L47.7 266.0 L47.8 265.5 L47.9 265.0 L48.0 264.5 L48.1 264.0 L48.2 263.5 L48.3 263.0 L48.4 262.5 L48.5 262.0 L48.6 261.5 L48.7 261.0 L48.7 260.5 L48.8 260.0 L48.9 259.5 L49.0 259.0 L49.0 258.5 L49.1 258.0 L49.2 257.5 L49.2 257.0 L49.3 256.5 L49.4 256.0 L49.4 255.5 L49.5 255.0 L49.5 254.5 L49.6 254.0 L49.6 253.5 L49.7 253.0 L49.7 252.5 L49.7 252.0 L49.8 251.5 L49.8 251.0 L49.8 250.5 L49.9 250.0 L49.9 249.5 L49.9 249.0 L49.9 248.5 L50.0 248.0 L50.0 247.5 L50.0 247.0 L50.0 246.5 L50.0 246.0 L50.0 245.5 L50.0 245.0 L50.0 244.5 L50.0 244.0 L50.0 243.5 L50.0 243.0 L50.0 242.5 L50.0 242.0 L49.9 241.5 L49.9 241.0 L49.9 240.5 L49.9 240.0 L49.8 239.5 L49.8 239.0 L49.8 238.5 L49.7 238.0 L49.7 237.5 L49.7 237.0 L49.6 236.5 L49.6 236.0 L49.5 235.5 L49.5 235.0 L49.4 234.5 L49.4 234.0 L49.3 233.5 L49.2 233.0 L49.2 232.5 L49.1 232.0 L49.0 231.5 L49.0 231.0 L48.9 230.5 L48.8 230.0 L48.7 229.5 L48.7 229.0 L48.6 228.5 L48.5 228.0 L48.4 227.5 L48.3 227.0 L48.2 226.5 L48.1 226.0 L48.0 225.5 L47.9 225.0 L47.8 224.5 L47.7 224.0 L47.6 223.5 L47.4 223.0 L47.3 222.5 L47.2 222.0 L47.1 221.5 L47.0 221.0 L46.8 220.5 L46.7 220.0 L46.6 219.5 L46.4 219.0 L46.3 218.5 L46.1 218.0 L46.0 217.5 L45.8 217.0 L45.7 216.5 L45.5 216.0 L45.4 215.5 L45.2 215.0 L45.0 214.5 L44.9 214.0 L44.7 213.5 L44.5 213.0 L59.5 213.0 L59.3 213.5 L59.1 214.0 L59.0 214.5 L58.8 215.0 L58.6 215.5 L58.5 216.0 L58.3 216.5 L58.2 217.0 L58.0 217.5 L57.9 218.0 L57.7 218.5 L57.6 219.0 L57.4 219.5 L57.3 220.0 L57.2 220.5 L57.0 221.0 L56.9 221.5 L56.8 222.0 L56.7 222.5 L56.6 223.0 L56.4 223.5 L56.3 224.0 L56.2 224.5 L56.1 225.0 L56.0 225.5 L55.9 226.0 L55.8 226.5 L55.7 227.0 L55.6 227.5 L55.5 228.0 L55.4 228.5 L55.3 229.0 L55.3 229.5 L55.2 230.0 L55.1 230.5 L55.0 231.0 L55.0 231.5 L54.9 232.0 L54.8 232.5 L54.8 233.0 L54.7 233.5 L54.6 234.0 L54.6 234.5 L54.5 235.0 L54.5 235.5 L54.4 236.0 L54.4 236.5 L54.3 237.0 L54.3 237.5 L54.3 238.0 L54.2 238.5 L54.2 239.0 L54.2 239.5 L54.1 240.0 L54.1 240.5 L54.1 241.0 L54.1 241.5 L54.0 242.0 L54.0 242.5 L54.0 243.0 L54.0 243.5 L54.0 244.0 L54.0 244.5 L54.0 245.0 L54.0 245.5 L54.0 246.0 L54.0 246.5 L54.0 247.0 L54.0 247.5 L54.0 248.0 L54.1 248.5 L54.1 249.0 L54.1 249.5 L54.1 250.0 L54.2 250.5 L54.2 251.0 L54.2 251.5 L54.3 252.0 L54.3 252.5 L54.3 253.0 L54.4 253.5 L54.4 254.0 L54.5 254.5 L54.5 255.0 L54.6 255.5 L54.6 256.0 L54.7 256.5 L54.8 257.0 L54.8 257.5 L54.9 258.0 L55.0 258.5 L55.0 259.0 L55.1 259.5 L55.2 260.0 L55.3 260.5 L55.3 261.0 L55.4 261.5 L55.5 262.0 L55.6 262.5 L55.7 263.0 L55.8 263.5 L55.9 264.0 L56.0 264.5 L56.1 265.0 L56.2 265.5 L56.3 266.0 L56.4 266.5 L56.6 267.0 L56.7 267.5 L56.8 268.0 L56.9 268.5 L57.0 269.0 L57.2 269.5 L57.3 270.0 L57.4 270.5 L57.6 271.0 L57.7 271.5 L57.9 272.0 L58.0 272.5 L58.2 273.0 L58.3 273.5 L58.5 274.0 L58.6 274.5 L58.8 275.0 L59.0 275.5 L59.1 276.0 L59.3 276.5 L59.5 277.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <polyline points="14.0,223.0 47.4,223.0 56.6,222.7 109.1,214.9 128.9,216.6 131.4,216.9 265.0,245.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="32.4,223.0 25.0,226.3 25.0,219.7" fill="currentColor" stroke="none"/>
+        <polygon points="204.9,232.4 197.0,234.1 198.3,227.6" fill="currentColor" stroke="none"/>
+        <polyline points="14.0,245.0 265.0,245.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="152.1,245.0 144.7,248.3 144.7,241.7" fill="currentColor" stroke="none"/>
+        <polyline points="14.0,267.0 47.4,267.0 56.6,267.3 109.1,275.1 128.9,273.4 131.4,273.1 265.0,245.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="32.4,267.0 25.0,270.3 25.0,263.7" fill="currentColor" stroke="none"/>
+        <polygon points="204.9,257.6 198.3,262.4 197.0,255.9" fill="currentColor" stroke="none"/>
+        <circle cx="265.0" cy="245.0" r="2.8" fill="currentColor"/>
+        <text x="30" y="316">concave lens</text>
+        <text x="282" y="238">now they meet</text>
+        <text x="282" y="252">on the retina</text>
+      </g>
+    </svg>
+    <figcaption>A concave lens spreads the rays slightly before they reach the eye, which moves the point where they meet back onto the retina. The curvature of a real spectacle lens is far gentler than the one drawn here; it is exaggerated so the shape is visible.</figcaption>
+  </figure>
+
+  <figure>
+    <svg viewBox="0 0 420 330" role="img" aria-label="Long sight: the rays reach the retina still converging and would meet behind it, and the same eye corrected by a convex lens.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <text x="14" y="16">Long sight, uncorrected: the eyeball is too short</text>
+        <ellipse cx="145.5" cy="83.0" rx="46.5" ry="56.0" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M106.3 109.0 L106.0 108.5 L105.7 108.0 L105.4 107.5 L105.1 107.0 L104.9 106.5 L104.6 106.0 L104.3 105.5 L104.1 105.0 L103.9 104.5 L103.6 104.0 L103.4 103.5 L103.2 103.0 L103.0 102.5 L102.8 102.0 L102.5 101.5 L102.4 101.0 L102.2 100.5 L102.0 100.0 L101.8 99.5 L101.6 99.0 L101.5 98.5 L101.3 98.0 L101.1 97.5 L101.0 97.0 L100.9 96.5 L100.7 96.0 L100.6 95.5 L100.5 95.0 L100.3 94.5 L100.2 94.0 L100.1 93.5 L100.0 93.0 L99.9 92.5 L99.8 92.0 L99.7 91.5 L99.6 91.0 L99.6 90.5 L99.5 90.0 L99.4 89.5 L99.4 89.0 L99.3 88.5 L99.3 88.0 L99.2 87.5 L99.2 87.0 L99.1 86.5 L99.1 86.0 L99.1 85.5 L99.0 85.0 L99.0 84.5 L99.0 84.0 L99.0 83.5 L99.0 83.0 L99.0 82.5 L99.0 82.0 L99.0 81.5 L99.0 81.0 L99.1 80.5 L99.1 80.0 L99.1 79.5 L99.2 79.0 L99.2 78.5 L99.3 78.0 L99.3 77.5 L99.4 77.0 L99.4 76.5 L99.5 76.0 L99.6 75.5 L99.6 75.0 L99.7 74.5 L99.8 74.0 L99.9 73.5 L100.0 73.0 L100.1 72.5 L100.2 72.0 L100.3 71.5 L100.5 71.0 L100.6 70.5 L100.7 70.0 L100.9 69.5 L101.0 69.0 L101.1 68.5 L101.3 68.0 L101.5 67.5 L101.6 67.0 L101.8 66.5 L102.0 66.0 L102.2 65.5 L102.4 65.0 L102.5 64.5 L102.8 64.0 L103.0 63.5 L103.2 63.0 L103.4 62.5 L103.6 62.0 L103.9 61.5 L104.1 61.0 L104.3 60.5 L104.6 60.0 L104.9 59.5 L105.1 59.0 L105.4 58.5 L105.7 58.0 L106.0 57.5 L106.3 57.0" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M127.3 109.0 L127.0 108.5 L126.7 108.0 L126.4 107.5 L126.1 107.0 L125.9 106.5 L125.6 106.0 L125.3 105.5 L125.1 105.0 L124.9 104.5 L124.6 104.0 L124.4 103.5 L124.2 103.0 L124.0 102.5 L123.8 102.0 L123.5 101.5 L123.4 101.0 L123.2 100.5 L123.0 100.0 L122.8 99.5 L122.6 99.0 L122.5 98.5 L122.3 98.0 L122.1 97.5 L122.0 97.0 L121.9 96.5 L121.7 96.0 L121.6 95.5 L121.5 95.0 L121.3 94.5 L121.2 94.0 L121.1 93.5 L121.0 93.0 L120.9 92.5 L120.8 92.0 L120.7 91.5 L120.6 91.0 L120.6 90.5 L120.5 90.0 L120.4 89.5 L120.4 89.0 L120.3 88.5 L120.3 88.0 L120.2 87.5 L120.2 87.0 L120.1 86.5 L120.1 86.0 L120.1 85.5 L120.0 85.0 L120.0 84.5 L120.0 84.0 L120.0 83.5 L120.0 83.0 L120.0 82.5 L120.0 82.0 L120.0 81.5 L120.0 81.0 L120.1 80.5 L120.1 80.0 L120.1 79.5 L120.2 79.0 L120.2 78.5 L120.3 78.0 L120.3 77.5 L120.4 77.0 L120.4 76.5 L120.5 76.0 L120.6 75.5 L120.6 75.0 L120.7 74.5 L120.8 74.0 L120.9 73.5 L121.0 73.0 L121.1 72.5 L121.2 72.0 L121.3 71.5 L121.5 71.0 L121.6 70.5 L121.7 70.0 L121.9 69.5 L122.0 69.0 L122.1 68.5 L122.3 68.0 L122.5 67.5 L122.6 67.0 L122.8 66.5 L123.0 66.0 L123.2 65.5 L123.4 65.0 L123.5 64.5 L123.8 64.0 L124.0 63.5 L124.2 63.0 L124.4 62.5 L124.6 62.0 L124.9 61.5 L125.1 61.0 L125.3 60.5 L125.6 60.0 L125.9 59.5 L126.1 59.0 L126.4 58.5 L126.7 58.0 L127.0 57.5 L127.3 57.0 L132.7 57.0 L133.0 57.5 L133.3 58.0 L133.6 58.5 L133.9 59.0 L134.1 59.5 L134.4 60.0 L134.7 60.5 L134.9 61.0 L135.1 61.5 L135.4 62.0 L135.6 62.5 L135.8 63.0 L136.0 63.5 L136.2 64.0 L136.5 64.5 L136.6 65.0 L136.8 65.5 L137.0 66.0 L137.2 66.5 L137.4 67.0 L137.5 67.5 L137.7 68.0 L137.9 68.5 L138.0 69.0 L138.1 69.5 L138.3 70.0 L138.4 70.5 L138.5 71.0 L138.7 71.5 L138.8 72.0 L138.9 72.5 L139.0 73.0 L139.1 73.5 L139.2 74.0 L139.3 74.5 L139.4 75.0 L139.4 75.5 L139.5 76.0 L139.6 76.5 L139.6 77.0 L139.7 77.5 L139.7 78.0 L139.8 78.5 L139.8 79.0 L139.9 79.5 L139.9 80.0 L139.9 80.5 L140.0 81.0 L140.0 81.5 L140.0 82.0 L140.0 82.5 L140.0 83.0 L140.0 83.5 L140.0 84.0 L140.0 84.5 L140.0 85.0 L139.9 85.5 L139.9 86.0 L139.9 86.5 L139.8 87.0 L139.8 87.5 L139.7 88.0 L139.7 88.5 L139.6 89.0 L139.6 89.5 L139.5 90.0 L139.4 90.5 L139.4 91.0 L139.3 91.5 L139.2 92.0 L139.1 92.5 L139.0 93.0 L138.9 93.5 L138.8 94.0 L138.7 94.5 L138.5 95.0 L138.4 95.5 L138.3 96.0 L138.1 96.5 L138.0 97.0 L137.9 97.5 L137.7 98.0 L137.5 98.5 L137.4 99.0 L137.2 99.5 L137.0 100.0 L136.8 100.5 L136.6 101.0 L136.5 101.5 L136.2 102.0 L136.0 102.5 L135.8 103.0 L135.6 103.5 L135.4 104.0 L135.1 104.5 L134.9 105.0 L134.7 105.5 L134.4 106.0 L134.1 106.5 L133.9 107.0 L133.6 107.5 L133.3 108.0 L133.0 108.5 L132.7 109.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <polyline points="14.0,61.0 104.1,61.0 124.0,63.4 136.7,65.2 192.0,75.9" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="63.6,61.0 56.2,64.3 56.2,57.7" fill="currentColor" stroke="none"/>
+        <polygon points="167.1,71.1 159.3,73.0 160.5,66.5" fill="currentColor" stroke="none"/>
+        <polyline points="192.0,75.9 228.8,83.0" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.5"/>
+        <polyline points="14.0,83.0 192.0,83.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="111.9,83.0 104.5,86.3 104.5,79.7" fill="currentColor" stroke="none"/>
+        <polyline points="14.0,105.0 104.1,105.0 124.0,102.6 136.7,100.8 192.0,90.1" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="63.6,105.0 56.2,108.3 56.2,101.7" fill="currentColor" stroke="none"/>
+        <polygon points="167.1,94.9 160.5,99.5 159.3,93.0" fill="currentColor" stroke="none"/>
+        <polyline points="192.0,90.1 228.8,83.0" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.5"/>
+        <circle cx="228.8" cy="83.0" r="2.8" fill="currentColor" opacity="0.55"/>
+        <text x="242" y="74">the rays are still</text>
+        <text x="242" y="88">coming together when</text>
+        <text x="242" y="102">they reach the retina</text>
+
+        <text x="14" y="178">Long sight, corrected by a convex lens</text>
+        <ellipse cx="145.5" cy="245.0" rx="46.5" ry="56.0" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M106.3 271.0 L106.0 270.5 L105.7 270.0 L105.4 269.5 L105.1 269.0 L104.9 268.5 L104.6 268.0 L104.3 267.5 L104.1 267.0 L103.9 266.5 L103.6 266.0 L103.4 265.5 L103.2 265.0 L103.0 264.5 L102.8 264.0 L102.5 263.5 L102.4 263.0 L102.2 262.5 L102.0 262.0 L101.8 261.5 L101.6 261.0 L101.5 260.5 L101.3 260.0 L101.1 259.5 L101.0 259.0 L100.9 258.5 L100.7 258.0 L100.6 257.5 L100.5 257.0 L100.3 256.5 L100.2 256.0 L100.1 255.5 L100.0 255.0 L99.9 254.5 L99.8 254.0 L99.7 253.5 L99.6 253.0 L99.6 252.5 L99.5 252.0 L99.4 251.5 L99.4 251.0 L99.3 250.5 L99.3 250.0 L99.2 249.5 L99.2 249.0 L99.1 248.5 L99.1 248.0 L99.1 247.5 L99.0 247.0 L99.0 246.5 L99.0 246.0 L99.0 245.5 L99.0 245.0 L99.0 244.5 L99.0 244.0 L99.0 243.5 L99.0 243.0 L99.1 242.5 L99.1 242.0 L99.1 241.5 L99.2 241.0 L99.2 240.5 L99.3 240.0 L99.3 239.5 L99.4 239.0 L99.4 238.5 L99.5 238.0 L99.6 237.5 L99.6 237.0 L99.7 236.5 L99.8 236.0 L99.9 235.5 L100.0 235.0 L100.1 234.5 L100.2 234.0 L100.3 233.5 L100.5 233.0 L100.6 232.5 L100.7 232.0 L100.9 231.5 L101.0 231.0 L101.1 230.5 L101.3 230.0 L101.5 229.5 L101.6 229.0 L101.8 228.5 L102.0 228.0 L102.2 227.5 L102.4 227.0 L102.5 226.5 L102.8 226.0 L103.0 225.5 L103.2 225.0 L103.4 224.5 L103.6 224.0 L103.9 223.5 L104.1 223.0 L104.3 222.5 L104.6 222.0 L104.9 221.5 L105.1 221.0 L105.4 220.5 L105.7 220.0 L106.0 219.5 L106.3 219.0" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M127.3 271.0 L127.0 270.5 L126.7 270.0 L126.4 269.5 L126.1 269.0 L125.9 268.5 L125.6 268.0 L125.3 267.5 L125.1 267.0 L124.9 266.5 L124.6 266.0 L124.4 265.5 L124.2 265.0 L124.0 264.5 L123.8 264.0 L123.5 263.5 L123.4 263.0 L123.2 262.5 L123.0 262.0 L122.8 261.5 L122.6 261.0 L122.5 260.5 L122.3 260.0 L122.1 259.5 L122.0 259.0 L121.9 258.5 L121.7 258.0 L121.6 257.5 L121.5 257.0 L121.3 256.5 L121.2 256.0 L121.1 255.5 L121.0 255.0 L120.9 254.5 L120.8 254.0 L120.7 253.5 L120.6 253.0 L120.6 252.5 L120.5 252.0 L120.4 251.5 L120.4 251.0 L120.3 250.5 L120.3 250.0 L120.2 249.5 L120.2 249.0 L120.1 248.5 L120.1 248.0 L120.1 247.5 L120.0 247.0 L120.0 246.5 L120.0 246.0 L120.0 245.5 L120.0 245.0 L120.0 244.5 L120.0 244.0 L120.0 243.5 L120.0 243.0 L120.1 242.5 L120.1 242.0 L120.1 241.5 L120.2 241.0 L120.2 240.5 L120.3 240.0 L120.3 239.5 L120.4 239.0 L120.4 238.5 L120.5 238.0 L120.6 237.5 L120.6 237.0 L120.7 236.5 L120.8 236.0 L120.9 235.5 L121.0 235.0 L121.1 234.5 L121.2 234.0 L121.3 233.5 L121.5 233.0 L121.6 232.5 L121.7 232.0 L121.9 231.5 L122.0 231.0 L122.1 230.5 L122.3 230.0 L122.5 229.5 L122.6 229.0 L122.8 228.5 L123.0 228.0 L123.2 227.5 L123.4 227.0 L123.5 226.5 L123.8 226.0 L124.0 225.5 L124.2 225.0 L124.4 224.5 L124.6 224.0 L124.9 223.5 L125.1 223.0 L125.3 222.5 L125.6 222.0 L125.9 221.5 L126.1 221.0 L126.4 220.5 L126.7 220.0 L127.0 219.5 L127.3 219.0 L132.7 219.0 L133.0 219.5 L133.3 220.0 L133.6 220.5 L133.9 221.0 L134.1 221.5 L134.4 222.0 L134.7 222.5 L134.9 223.0 L135.1 223.5 L135.4 224.0 L135.6 224.5 L135.8 225.0 L136.0 225.5 L136.2 226.0 L136.5 226.5 L136.6 227.0 L136.8 227.5 L137.0 228.0 L137.2 228.5 L137.4 229.0 L137.5 229.5 L137.7 230.0 L137.9 230.5 L138.0 231.0 L138.1 231.5 L138.3 232.0 L138.4 232.5 L138.5 233.0 L138.7 233.5 L138.8 234.0 L138.9 234.5 L139.0 235.0 L139.1 235.5 L139.2 236.0 L139.3 236.5 L139.4 237.0 L139.4 237.5 L139.5 238.0 L139.6 238.5 L139.6 239.0 L139.7 239.5 L139.7 240.0 L139.8 240.5 L139.8 241.0 L139.9 241.5 L139.9 242.0 L139.9 242.5 L140.0 243.0 L140.0 243.5 L140.0 244.0 L140.0 244.5 L140.0 245.0 L140.0 245.5 L140.0 246.0 L140.0 246.5 L140.0 247.0 L139.9 247.5 L139.9 248.0 L139.9 248.5 L139.8 249.0 L139.8 249.5 L139.7 250.0 L139.7 250.5 L139.6 251.0 L139.6 251.5 L139.5 252.0 L139.4 252.5 L139.4 253.0 L139.3 253.5 L139.2 254.0 L139.1 254.5 L139.0 255.0 L138.9 255.5 L138.8 256.0 L138.7 256.5 L138.5 257.0 L138.4 257.5 L138.3 258.0 L138.1 258.5 L138.0 259.0 L137.9 259.5 L137.7 260.0 L137.5 260.5 L137.4 261.0 L137.2 261.5 L137.0 262.0 L136.8 262.5 L136.6 263.0 L136.5 263.5 L136.2 264.0 L136.0 264.5 L135.8 265.0 L135.6 265.5 L135.4 266.0 L135.1 266.5 L134.9 267.0 L134.7 267.5 L134.4 268.0 L134.1 268.5 L133.9 269.0 L133.6 269.5 L133.3 270.0 L133.0 270.5 L132.7 271.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M50.8 277.0 L50.7 276.5 L50.5 276.0 L50.4 275.5 L50.3 275.0 L50.1 274.5 L50.0 274.0 L49.8 273.5 L49.7 273.0 L49.6 272.5 L49.4 272.0 L49.3 271.5 L49.2 271.0 L49.1 270.5 L48.9 270.0 L48.8 269.5 L48.7 269.0 L48.6 268.5 L48.5 268.0 L48.4 267.5 L48.3 267.0 L48.2 266.5 L48.1 266.0 L48.0 265.5 L47.9 265.0 L47.8 264.5 L47.7 264.0 L47.6 263.5 L47.5 263.0 L47.4 262.5 L47.3 262.0 L47.3 261.5 L47.2 261.0 L47.1 260.5 L47.0 260.0 L47.0 259.5 L46.9 259.0 L46.8 258.5 L46.8 258.0 L46.7 257.5 L46.7 257.0 L46.6 256.5 L46.6 256.0 L46.5 255.5 L46.5 255.0 L46.4 254.5 L46.4 254.0 L46.3 253.5 L46.3 253.0 L46.3 252.5 L46.2 252.0 L46.2 251.5 L46.2 251.0 L46.1 250.5 L46.1 250.0 L46.1 249.5 L46.1 249.0 L46.1 248.5 L46.0 248.0 L46.0 247.5 L46.0 247.0 L46.0 246.5 L46.0 246.0 L46.0 245.5 L46.0 245.0 L46.0 244.5 L46.0 244.0 L46.0 243.5 L46.0 243.0 L46.0 242.5 L46.0 242.0 L46.1 241.5 L46.1 241.0 L46.1 240.5 L46.1 240.0 L46.1 239.5 L46.2 239.0 L46.2 238.5 L46.2 238.0 L46.3 237.5 L46.3 237.0 L46.3 236.5 L46.4 236.0 L46.4 235.5 L46.5 235.0 L46.5 234.5 L46.6 234.0 L46.6 233.5 L46.7 233.0 L46.7 232.5 L46.8 232.0 L46.8 231.5 L46.9 231.0 L47.0 230.5 L47.0 230.0 L47.1 229.5 L47.2 229.0 L47.3 228.5 L47.3 228.0 L47.4 227.5 L47.5 227.0 L47.6 226.5 L47.7 226.0 L47.8 225.5 L47.9 225.0 L48.0 224.5 L48.1 224.0 L48.2 223.5 L48.3 223.0 L48.4 222.5 L48.5 222.0 L48.6 221.5 L48.7 221.0 L48.8 220.5 L48.9 220.0 L49.1 219.5 L49.2 219.0 L49.3 218.5 L49.4 218.0 L49.6 217.5 L49.7 217.0 L49.8 216.5 L50.0 216.0 L50.1 215.5 L50.3 215.0 L50.4 214.5 L50.5 214.0 L50.7 213.5 L50.8 213.0 L53.2 213.0 L53.3 213.5 L53.5 214.0 L53.6 214.5 L53.7 215.0 L53.9 215.5 L54.0 216.0 L54.2 216.5 L54.3 217.0 L54.4 217.5 L54.6 218.0 L54.7 218.5 L54.8 219.0 L54.9 219.5 L55.1 220.0 L55.2 220.5 L55.3 221.0 L55.4 221.5 L55.5 222.0 L55.6 222.5 L55.7 223.0 L55.8 223.5 L55.9 224.0 L56.0 224.5 L56.1 225.0 L56.2 225.5 L56.3 226.0 L56.4 226.5 L56.5 227.0 L56.6 227.5 L56.7 228.0 L56.7 228.5 L56.8 229.0 L56.9 229.5 L57.0 230.0 L57.0 230.5 L57.1 231.0 L57.2 231.5 L57.2 232.0 L57.3 232.5 L57.3 233.0 L57.4 233.5 L57.4 234.0 L57.5 234.5 L57.5 235.0 L57.6 235.5 L57.6 236.0 L57.7 236.5 L57.7 237.0 L57.7 237.5 L57.8 238.0 L57.8 238.5 L57.8 239.0 L57.9 239.5 L57.9 240.0 L57.9 240.5 L57.9 241.0 L57.9 241.5 L58.0 242.0 L58.0 242.5 L58.0 243.0 L58.0 243.5 L58.0 244.0 L58.0 244.5 L58.0 245.0 L58.0 245.5 L58.0 246.0 L58.0 246.5 L58.0 247.0 L58.0 247.5 L58.0 248.0 L57.9 248.5 L57.9 249.0 L57.9 249.5 L57.9 250.0 L57.9 250.5 L57.8 251.0 L57.8 251.5 L57.8 252.0 L57.7 252.5 L57.7 253.0 L57.7 253.5 L57.6 254.0 L57.6 254.5 L57.5 255.0 L57.5 255.5 L57.4 256.0 L57.4 256.5 L57.3 257.0 L57.3 257.5 L57.2 258.0 L57.2 258.5 L57.1 259.0 L57.0 259.5 L57.0 260.0 L56.9 260.5 L56.8 261.0 L56.7 261.5 L56.7 262.0 L56.6 262.5 L56.5 263.0 L56.4 263.5 L56.3 264.0 L56.2 264.5 L56.1 265.0 L56.0 265.5 L55.9 266.0 L55.8 266.5 L55.7 267.0 L55.6 267.5 L55.5 268.0 L55.4 268.5 L55.3 269.0 L55.2 269.5 L55.1 270.0 L54.9 270.5 L54.8 271.0 L54.7 271.5 L54.6 272.0 L54.4 272.5 L54.3 273.0 L54.2 273.5 L54.0 274.0 L53.9 274.5 L53.7 275.0 L53.6 275.5 L53.5 276.0 L53.3 276.5 L53.2 277.0 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <polyline points="14.0,223.0 48.3,223.0 55.8,223.3 102.1,227.6 122.0,230.9 138.7,233.8 192.0,245.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="32.8,223.0 25.5,226.3 25.5,219.7" fill="currentColor" stroke="none"/>
+        <polygon points="168.0,239.9 160.1,241.7 161.5,235.2" fill="currentColor" stroke="none"/>
+        <polyline points="14.0,245.0 192.0,245.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="111.9,245.0 104.5,248.3 104.5,241.7" fill="currentColor" stroke="none"/>
+        <polyline points="14.0,267.0 48.3,267.0 55.8,266.7 102.1,262.4 122.0,259.1 138.7,256.2 192.0,245.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <polygon points="32.8,267.0 25.5,270.3 25.5,263.7" fill="currentColor" stroke="none"/>
+        <polygon points="168.0,250.1 161.5,254.8 160.1,248.3" fill="currentColor" stroke="none"/>
+        <circle cx="192.0" cy="245.0" r="2.8" fill="currentColor"/>
+        <text x="30" y="316">convex lens</text>
+        <text x="206" y="238">now they meet</text>
+        <text x="206" y="252">on the retina</text>
+      </g>
+    </svg>
+    <figcaption>A convex lens starts the rays coming together before they reach the eye, which moves the point where they meet forward onto the retina. Its curvature is exaggerated here in the same way.</figcaption>
+  </figure>
+
+  <figure>
+    <svg viewBox="0 0 420 180" role="img" aria-label="The same row of letters seen blurred and seen sharply.">
+      <defs>
+        <filter id="softblur" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="3.4"/>
+        </filter>
+      </defs>
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <rect x="14" y="34" width="180" height="112" fill="none" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+        <rect x="226" y="34" width="180" height="112" fill="none" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+        <text x="14" y="24">focus not on the retina</text>
+        <text x="226" y="24">focus on the retina</text>
+        <g filter="url(#softblur)">
+          <text x="104" y="88" text-anchor="middle" font-size="40" fill="currentColor">E F P</text>
+          <text x="104" y="124" text-anchor="middle" font-size="22" fill="currentColor">T O Z L</text>
+        </g>
+        <text x="316" y="88" text-anchor="middle" font-size="40" fill="currentColor">E F P</text>
+        <text x="316" y="124" text-anchor="middle" font-size="22" fill="currentColor">T O Z L</text>
+        <text x="14" y="166">The eye and the letters are unchanged. Only where the rays meet has moved.</text>
+      </g>
+    </svg>
+    <figcaption>Light from a point on an object spreads out before it reaches the eye. When the rays meet exactly on the retina, that point is recorded as a point. When they meet in front of it or behind it, each point of the object is spread across a small patch of retina, and the patches overlap.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>Access to lenses</h3>
+
+  <p>The science above has been understood for a long time. Light travels straight, slows in glass, bends at a boundary, and a curved piece of glass can be ground to place the focus where it is needed.</p>
+
+  <p>Somewhere over a billion people worldwide need vision correction and do not have it. Mostly this is not because the lenses are difficult to make, since the design has been understood for centuries and the glass costs very little. It is because there is nobody nearby to test their eyes and no way to pay for the result.</p>
+
+  <p>The effects are measurable. Children who cannot see the board are often assumed to be struggling with the work itself. Adults lose work that depends on close vision. Studies of programmes that supply glasses find improvements in reading scores and in earnings.</p>
+
+  <p>Cheap non-prescription reading glasses, the rack of them in the supermarket, are argued about for this reason. They are convex lenses of the same strength in each eye, available in a few fixed strengths. For many people that is close enough, and far better than no correction. They cannot correct two eyes that differ from each other, and they involve no eye examination, so conditions that an examination would detect go unnoticed.</p>
+</section>
+
+<section>
+  <h3>Words used here</h3>
+
+  <dl class="glossary">
+    <dt>Ray</dt><dd>A straight line drawn to show the path light has taken.</dd>
+    <dt>Medium</dt><dd>Whatever light is travelling through: air, water, glass.</dd>
+    <dt>Refraction</dt><dd>The change of direction when light changes speed at a boundary.</dd>
+    <dt>Convex</dt><dd>A lens shape that is fatter in the middle. It converges light.</dd>
+    <dt>Concave</dt><dd>A lens shape that is thinner in the middle. It diverges light.</dd>
+    <dt>Converge</dt><dd>To come together at a point.</dd>
+    <dt>Diverge</dt><dd>To spread apart.</dd>
+    <dt>Cornea</dt><dd>The clear front surface of the eye, which does most of the bending.</dd>
+    <dt>Retina</dt><dd>The layer of light-sensing cells at the back of the eye.</dd>
+    <dt>Inverted</dt><dd>Upside down.</dd>
+    <dt>Magnified</dt><dd>Larger than the real object. Diminished means smaller.</dd>
+    <dt>Short sight</dt><dd>Focus falls in front of the retina. Corrected with a concave lens.</dd>
+    <dt>Long sight</dt><dd>Focus falls behind the retina. Corrected with a convex lens.</dd>
+  </dl>
+</section>
+<!-- ============ CHAPTER THREE ============ -->
+
+<section class="chapter-opener" id="water">
+  <h2>Wai and Kai</h2>
+
+  <p class="lead">This chapter is about the properties of water, where those properties come from, and what water carries with it.</p>
+</section>
+
+<section>
+  <h3>The properties of water</h3>
+
+  <p>Water is three atoms. One oxygen, two hydrogen, written H<sub>2</sub>O. By the standards of such a small molecule it should be a gas at room temperature, like the similarly sized molecules around it in the periodic table.</p>
+
+  <p>Instead it is a liquid, it climbs up the inside of narrow tubes, it holds insects on its surface, it absorbs enormous amounts of heat without getting much hotter, and it dissolves a greater range of substances than anything else we know of.</p>
+
+  <p>These properties all follow from how the three atoms are joined.</p>
+</section>
+
+<section>
+  <h3>Sharing, but not evenly</h3>
+
+  <p>In the chapter on salts, atoms reached full outer shells by handing electrons over completely. One atom lost, one gained, and the resulting ions stuck together by charge.</p>
+
+  <p>There is a second way, and water uses it. The atoms share electrons instead. Each shared pair counts towards a full outer shell for both atoms at once, which satisfies both of them without anything being given away. A shared pair like this is a <span class="term">covalent bond</span>, and molecules such as water, oxygen and carbon dioxide are all held together this way.</p>
+
+  <p>The sharing is not equal. Oxygen pulls on the shared electrons harder than hydrogen does, so the electrons spend more of their time at the oxygen end of the molecule.</p>
+
+  <p>Electrons are negative. So the oxygen end finishes up slightly negative, and the two hydrogen ends finish up slightly positive. The molecule as a whole has no charge, but it has a negative end and a positive end. A molecule like that is called <span class="term">polar</span>, in the same sense that a magnet has poles.</p>
+
+  <p>Water molecules are also bent rather than straight, which is what keeps the two positive ends on the same side instead of cancelling out.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 170" role="img" aria-label="A water molecule showing the bent shape, with a slightly negative oxygen end and slightly positive hydrogen ends.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="12" fill="currentColor">
+        <circle cx="170" cy="60" r="28" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="170" y="65" text-anchor="middle" font-size="15">O</text>
+        <circle cx="118" cy="118" r="18" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="118" y="123" text-anchor="middle" font-size="13">H</text>
+        <circle cx="222" cy="118" r="18" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="222" y="123" text-anchor="middle" font-size="13">H</text>
+        <g stroke="currentColor" stroke-width="1.3">
+          <line x1="150" y1="81" x2="131" y2="101"/>
+          <line x1="190" y1="81" x2="209" y2="101"/>
+        </g>
+        <text x="206" y="34" font-size="12">slightly negative here</text>
+        <text x="250" y="130" font-size="12">slightly positive</text>
+        <text x="250" y="146" font-size="12">at both of these</text>
+        <g stroke="currentColor" stroke-width="0.7" fill="none">
+          <path d="M202 30 L186 44"/>
+          <path d="M246 124 L240 120"/>
+        </g>
+      </g>
+    </svg>
+    <figcaption>A water molecule. The bend is about 104 degrees, and it is the reason the two positive ends do not cancel each other out.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h3>Which is why water sticks to itself</h3>
+
+  <p>Give every molecule a positive end and a negative end and they will line up, negative to positive, with the molecules around them. Water molecules cling to each other constantly, swapping partners billions of times a second but never quite letting go.</p>
+
+  <p>Water sticking to water is called <span class="term">cohesion</span>. It is why a drop on a bench pulls itself into a dome instead of spreading flat, why you can fill a glass slightly above the rim before it spills, and why a small insect can stand on a pond. The surface is not a skin, but it behaves like one, because the molecules at the top have nothing above them to cling to and so pull sideways and down on each other instead. That effect has a name of its own, <span class="term">surface tension</span>.</p>
+
+  <p>Water sticking to other things is called <span class="term">adhesion</span>. Pour water carefully down a piece of string and it will follow the string rather than falling, because it is gripping the string and gripping itself at the same time. The same two effects together pull water up the inside of a narrow tube, and up through the roots and stems of every plant you have ever seen.</p>
+
+  <p>A tree has no pump. Water evaporates from the leaves at the top, and the column of water below is drawn upward behind it, held together by the attraction between the molecules.</p>
+</section>
+
+<section>
+  <h3>Why water dissolves so much</h3>
+
+  <p>A crystal of salt is a rigid grid of positive and negative ions held together by their charges. Put one into water.</p>
+
+  <p>Water molecules have a negative end and a positive end. The negative ends crowd around each positive ion in the crystal. The positive ends crowd around each negative ion. Each water molecule pulls only weakly, but there are a great many of them, and together they pull the grid apart ion by ion. Each freed ion drifts away wrapped in a shell of water molecules.</p>
+
+  <p>That is dissolving. The salt is still present, as separated ions spread through the water. Evaporate the water and the crystal re-forms.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 290" role="img" aria-label="Water molecules surrounding ions pulled from a salt crystal, with the oxygen end turned towards a positive ion and the hydrogen ends towards a negative ion.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <circle cx="30" cy="78" r="13" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="30" y="82" text-anchor="middle" font-size="11">+</text>
+        <circle cx="60" cy="78" r="13" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="60" y="82" text-anchor="middle" font-size="11">&minus;</text>
+        <circle cx="30" cy="108" r="13" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="30" y="112" text-anchor="middle" font-size="11">&minus;</text>
+        <circle cx="60" cy="108" r="13" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="60" y="112" text-anchor="middle" font-size="11">+</text>
+        <circle cx="30" cy="138" r="13" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="30" y="142" text-anchor="middle" font-size="11">+</text>
+        <circle cx="60" cy="138" r="13" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="60" y="142" text-anchor="middle" font-size="11">&minus;</text>
+        <text x="26" y="186" font-size="11">the crystal</text>
+        <line x1="82" y1="138" x2="120" y2="138" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+        <polygon points="126,138 118,134 118,142" fill="currentColor"/>
+        <line x1="229.5" y1="98.6" x2="234.7" y2="117.3" stroke="currentColor" stroke-width="1"/>
+        <line x1="229.5" y1="98.6" x2="248.8" y2="100.4" stroke="currentColor" stroke-width="1"/>
+        <circle cx="229.5" cy="98.6" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="229.5" y="102.1" text-anchor="middle" font-size="10">O</text>
+        <circle cx="234.7" cy="117.3" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="234.7" y="120.3" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="248.8" cy="100.4" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="248.8" y="103.4" text-anchor="middle" font-size="8.5">H</text>
+        <line x1="184.4" y1="102.5" x2="165.7" y2="107.7" stroke="currentColor" stroke-width="1"/>
+        <line x1="184.4" y1="102.5" x2="182.6" y2="121.8" stroke="currentColor" stroke-width="1"/>
+        <circle cx="184.4" cy="102.5" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="184.4" y="106.0" text-anchor="middle" font-size="10">O</text>
+        <circle cx="165.7" cy="107.7" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="165.7" y="110.7" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="182.6" cy="121.8" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="182.6" y="124.8" text-anchor="middle" font-size="8.5">H</text>
+        <line x1="180.5" y1="57.4" x2="175.3" y2="38.7" stroke="currentColor" stroke-width="1"/>
+        <line x1="180.5" y1="57.4" x2="161.2" y2="55.6" stroke="currentColor" stroke-width="1"/>
+        <circle cx="180.5" cy="57.4" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="180.5" y="60.9" text-anchor="middle" font-size="10">O</text>
+        <circle cx="175.3" cy="38.7" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="175.3" y="41.7" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="161.2" cy="55.6" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="161.2" y="58.6" text-anchor="middle" font-size="8.5">H</text>
+        <line x1="225.6" y1="53.5" x2="244.3" y2="48.3" stroke="currentColor" stroke-width="1"/>
+        <line x1="225.6" y1="53.5" x2="227.4" y2="34.2" stroke="currentColor" stroke-width="1"/>
+        <circle cx="225.6" cy="53.5" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="225.6" y="57.0" text-anchor="middle" font-size="10">O</text>
+        <circle cx="244.3" cy="48.3" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="244.3" y="51.3" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="227.4" cy="34.2" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="227.4" y="37.2" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="205" cy="78" r="15" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <text x="205" y="83" text-anchor="middle" font-size="14">+</text>
+        <text x="286" y="58">oxygen ends turn</text>
+        <text x="286" y="72">towards a positive ion</text>
+        <line x1="241.8" y1="242.9" x2="223.7" y2="239.5" stroke="currentColor" stroke-width="1"/>
+        <line x1="241.8" y1="242.9" x2="235.3" y2="225.7" stroke="currentColor" stroke-width="1"/>
+        <circle cx="241.8" cy="242.9" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="241.8" y="246.4" text-anchor="middle" font-size="10">O</text>
+        <circle cx="223.7" cy="239.5" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="223.7" y="242.5" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="235.3" cy="225.7" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="235.3" y="228.7" text-anchor="middle" font-size="8.5">H</text>
+        <line x1="174.1" y1="248.8" x2="177.5" y2="230.7" stroke="currentColor" stroke-width="1"/>
+        <line x1="174.1" y1="248.8" x2="191.3" y2="242.3" stroke="currentColor" stroke-width="1"/>
+        <circle cx="174.1" cy="248.8" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="174.1" y="252.3" text-anchor="middle" font-size="10">O</text>
+        <circle cx="177.5" cy="230.7" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="177.5" y="233.7" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="191.3" cy="242.3" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="191.3" y="245.3" text-anchor="middle" font-size="8.5">H</text>
+        <line x1="168.2" y1="181.1" x2="186.3" y2="184.5" stroke="currentColor" stroke-width="1"/>
+        <line x1="168.2" y1="181.1" x2="174.7" y2="198.3" stroke="currentColor" stroke-width="1"/>
+        <circle cx="168.2" cy="181.1" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="168.2" y="184.6" text-anchor="middle" font-size="10">O</text>
+        <circle cx="186.3" cy="184.5" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="186.3" y="187.5" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="174.7" cy="198.3" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="174.7" y="201.3" text-anchor="middle" font-size="8.5">H</text>
+        <line x1="235.9" y1="175.2" x2="232.5" y2="193.3" stroke="currentColor" stroke-width="1"/>
+        <line x1="235.9" y1="175.2" x2="218.7" y2="181.7" stroke="currentColor" stroke-width="1"/>
+        <circle cx="235.9" cy="175.2" r="10" fill="var(--paper)" stroke="currentColor" stroke-width="1.2"/>
+        <text x="235.9" y="178.7" text-anchor="middle" font-size="10">O</text>
+        <circle cx="232.5" cy="193.3" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="232.5" y="196.3" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="218.7" cy="181.7" r="6.5" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="218.7" y="184.7" text-anchor="middle" font-size="8.5">H</text>
+        <circle cx="205" cy="212" r="15" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <text x="205" y="217" text-anchor="middle" font-size="14">&minus;</text>
+        <text x="286" y="198">hydrogen ends turn</text>
+        <text x="286" y="212">towards a negative ion</text>
+      </g>
+    </svg>
+    <figcaption>Each water molecule turns so that its nearer end is the one attracted to the ion. The molecule itself has no overall charge in either case; only its ends are slightly charged.</figcaption>
+  </figure>
+
+  <p>There is a limit. Keep adding salt and eventually the water cannot hold any more, and the extra sits on the bottom undissolved. At that point the solution is <span class="term">saturated</span>. Warming the water usually raises the limit, which is why sugar dissolves more readily in hot tea.</p>
+
+  <p>Water is often called the universal solvent, which overstates it slightly. It is excellent at dissolving things that are themselves charged or polar, such as salts and sugars. It is poor at dissolving things that are neither, which is why oil floats in a separate layer and why rain does not wash the wax off a leaf.</p>
+</section>
+
+<section>
+  <h3>Water carries whatever it has passed through</h3>
+
+  <p>Because water dissolves so readily, water in the natural world is never just water. Rain falling through the air picks up gases. Water moving through soil and rock picks up whatever the rock will give it: calcium, magnesium, sodium, chloride, sulfate, nitrate. Seawater is loaded with it, and even a clear mountain stream is a dilute solution of a dozen things.</p>
+
+  <p>That leads to a convenient way of measuring it. Pure water conducts electricity poorly. Dissolved ions are charged and free to move, so water with ions in it conducts much better, and the more ions the better it conducts.</p>
+
+  <p>Measuring <span class="term">electrical conductivity</span> therefore gives a quick figure for how much is dissolved in a sample. Dip two electrodes in, apply a small voltage, measure the current. It indicates how much is dissolved rather than what, and it takes seconds and needs no laboratory. Seawater reads high, rainwater low. A river reading higher than its own historical range indicates a change upstream.</p>
+</section>
+
+<section>
+  <h3>When what is carried is harmful</h3>
+
+  <p>A <span class="term">toxin</span>, loosely, is a substance that causes harm to a living thing. The word covers a wide range, and the part that matters for water is that dose decides almost everything. Copper is essential to you in very small amounts and poisonous in larger ones. So is selenium. So, in its way, is salt.</p>
+
+  <p>Some metals have no biological role and cause harm at very low concentrations. Lead interferes with the developing nervous system. Mercury accumulates in fish, and then in whatever eats the fish. Arsenic occurs naturally in some groundwater. These are monitored closely, partly because they persist: an organic pollutant may break down over months, while an element cannot break down at all.</p>
+
+  <p>The most widespread freshwater problem in New Zealand is nitrate. Fertiliser and animal urine put nitrogen into the soil, and rain carries it through to the groundwater and the streams, where it acts as a nutrient. Algae grow rapidly, then die and decompose. Decomposition consumes dissolved oxygen, and fish and insects cannot survive below a certain oxygen level. A river in this condition can look green and healthy from the bank.</p>
+</section>
+
+<section>
+  <h3>Two ways of knowing a river</h3>
+
+  <p>The methods above measure a river by taking a sample away from it: conductivity, nitrate concentration, dissolved oxygen, counts of particular insects. Each produces a number, and numbers can be compared between places and across years.</p>
+
+  <p>There is a second framework operating in New Zealand water management, and it starts from a different place. In te ao Māori, a body of water has <span class="term">mauri</span>, a life force, and its condition is a matter of the health and standing of the water itself, not only of its usefulness to people. Water is a taonga, and the relationship with it carries obligations rather than just rights. The word wai means water; kai means food. Putting the two side by side, as the title of this chapter does, says something about the connection: what the water is like determines what can be gathered from it and whether that food is safe.</p>
+
+  <p>This is written into how freshwater is managed in New Zealand, through the principle of Te Mana o te Wai, which sets an order of priority: the health of the water body first, people's essential needs for water second, and other uses after that. It affects what a consent to take or discharge water has to satisfy.</p>
+
+  <p>The two approaches answer different questions. A conductivity meter measures what is dissolved in a sample. A long relationship with a river records how it has changed, what it supports, and what it is used for, over a period longer than any monitoring record.</p>
+</section>
+
+<section>
+  <h3>Words used here</h3>
+
+  <dl class="glossary">
+    <dt>Covalent bond</dt><dd>A pair of electrons shared between two atoms, counting towards a full shell for both.</dd>
+    <dt>Polar</dt><dd>Having a slightly positive end and a slightly negative end, because electrons are shared unevenly.</dd>
+    <dt>Cohesion</dt><dd>Water sticking to water.</dd>
+    <dt>Adhesion</dt><dd>Water sticking to other surfaces.</dd>
+    <dt>Surface tension</dt><dd>The effect that makes a water surface behave like a stretched skin.</dd>
+    <dt>Solvent</dt><dd>The liquid doing the dissolving. Water is the most common one.</dd>
+    <dt>Solute</dt><dd>The substance being dissolved.</dd>
+    <dt>Saturated</dt><dd>Holding as much dissolved substance as it can at that temperature.</dd>
+    <dt>Electrical conductivity</dt><dd>How well water carries a current. It rises with the amount of dissolved ions.</dd>
+    <dt>Toxin</dt><dd>A substance that causes harm to a living thing. The dose usually decides.</dd>
+    <dt>Mauri</dt><dd>Life force. In te ao Māori, a river or lake has one, and its condition matters in its own right.</dd>
+  </dl>
+</section>
+<!-- ============ CHAPTER FOUR ============ -->
+
+<section class="chapter-opener" id="related">
+  <h2>Are We Related?</h2>
+
+  <p class="lead">This chapter covers what makes something living, how organisms are sorted into groups, where adaptations come from, and the evidence that all living things share an ancestor.</p>
+</section>
+
+<section>
+  <h3>What counts as alive</h3>
+
+  <p>Defining life is more difficult than it appears. A candle flame consumes fuel, gives off heat, grows and can spread. A crystal in a saturated solution grows. Neither is alive.</p>
+
+  <p>Biology uses a list of processes that a living organism carries out. The usual way of remembering the list is the name MRS GREN.</p>
+
+  <table>
+    <tr><th>Letter</th><th>Means</th><th>Which is</th></tr>
+    <tr><td>M</td><td>Movement</td><td>Changing position or shape under its own control</td>
+    </tr><tr><td>R</td><td>Respiration</td><td>Releasing energy from food inside its cells</td></tr>
+    <tr><td>S</td><td>Sensitivity</td><td>Detecting and responding to its surroundings</td></tr>
+    <tr><td>G</td><td>Growth</td><td>Getting larger or more complex, from the inside</td></tr>
+    <tr><td>R</td><td>Reproduction</td><td>Producing more of its own kind</td></tr>
+    <tr><td>E</td><td>Excretion</td><td>Getting rid of the waste its own chemistry makes</td></tr>
+    <tr><td>N</td><td>Nutrition</td><td>Taking in or making the materials it needs</td></tr>
+  </table>
+
+  <p>Something that does all seven is alive. The candle fails on several, most obviously reproduction and nutrition. A plant meets all seven, including movement, which it carries out slowly.</p>
+
+  <p>Every living organism is also made of cells.</p>
+</section>
+
+<section>
+  <h3>There is an enormous amount of it</h3>
+
+  <p>Around two million species have been named and described. Estimates of the total run to about eight million, with most of the difference being insects, fungi, and deep ocean organisms. That variety is called <span class="term">biodiversity</span>.</p>
+
+  <p>The familiar groups sort some of it: mammals, birds, reptiles, fish, amphibians, plants. Each is defined by features its members share.</p>
+
+  <table>
+    <tr><th>Group</th><th>Shared features</th></tr>
+    <tr><td>Mammals</td><td>Fur or hair, feed young on milk, warm blooded, lungs</td></tr>
+    <tr><td>Birds</td><td>Feathers, beak, lay hard shelled eggs, warm blooded</td></tr>
+    <tr><td>Reptiles</td><td>Dry scaly skin, lay leathery eggs on land, cold blooded</td></tr>
+    <tr><td>Amphibians</td><td>Moist skin, eggs laid in water, young live in water</td></tr>
+    <tr><td>Fish</td><td>Wet scales, gills, fins, eggs laid in water</td></tr>
+    <tr><td>Plants</td><td>Make their own food from light, cell walls, do not move about</td></tr>
+  </table>
+
+  <p>The sorting continues in both directions. These groups sit inside larger ones and divide into smaller ones, down to the individual species. Sorting like this is called <span class="term">classification</span>, and it produces a branching tree rather than a set of separate boxes.</p>
+</section>
+
+<section>
+  <h3>Adaptations</h3>
+
+  <p>An <span class="term">adaptation</span> is any feature of an organism that gives it some advantage where it lives.</p>
+
+  <p>A penguin is a collection of them. Its feathers are short, stiff and densely overlapping, which is poor for flying and excellent for waterproofing. It has a thick layer of fat under the skin. Its wings are flattened into paddles. Its blood vessels run so that the warm blood going to its feet passes right beside the cold blood coming back, warming it on the way, which is why a penguin can stand on ice without losing all its heat through its feet.</p>
+
+  <p>A snowshoe hare has a different set. Its feet are oversized and splayed, so it can run on soft snow instead of sinking. Its fur is brown in summer and white in winter, and the change is triggered by day length.</p>
+
+  <p>Each of these allows the organism to carry out the MRS GREN processes in a particular environment. An adaptation is a feature that addresses a specific difficulty of living where the organism lives.</p>
+</section>
+
+<section>
+  <h3>Natural selection</h3>
+
+  <p>The explanation rests on three facts, none of which is controversial on its own.</p>
+
+  <p><span class="term">One.</span> Individuals of the same species vary. Some hares have slightly larger feet than others.</p>
+
+  <p><span class="term">Two.</span> More offspring are produced than can possibly survive. A single plant may release thousands of seeds, and if all of them grew the world would be covered in that plant within a few generations. It is not, so nearly all of them die.</p>
+
+  <p><span class="term">Three.</span> The variation affects which individuals survive. In deep snow, a hare with larger feet escapes the fox slightly more often than one with smaller feet. A small difference in survival rate is sufficient.</p>
+
+  <p>These three together produce a result. The survivors are disproportionately those whose variation helped, they are the ones that breed, and their offspring tend to resemble them. The next generation therefore has slightly larger feet on average than the last. Over many generations the average foot size increases substantially.</p>
+
+  <p>That process is <span class="term">natural selection</span>, and the accumulated change it produces over very long periods is <span class="term">evolution</span>. Nothing in it requires intention or planning. It needs only variation, more offspring than can survive, and inheritance.</p>
+
+  <p>The process also works in reverse. If the environment changes so that an adaptation no longer helps, it stops being favoured. A hare that turns white in November, in a place where the snow now arrives in January, is a white animal on brown ground and is more visible to predators. The trigger for the colour change is day length, which has not altered, while the timing of the snow has.</p>
+</section>
+
+<section>
+  <h3>The molecule that carries all this</h3>
+
+  <p>Natural selection requires offspring to resemble their parents, so the instructions must be carried physically from one generation to the next. The molecule that carries them is <span class="term">DNA</span>.</p>
+
+  <p>DNA sits in the <span class="term">nucleus</span> of the cell, which is the compartment at its centre. Its shape is a long ladder twisted into a spiral, called a <span class="term">double helix</span>.</p>
+
+  <p>The two uprights of the ladder are structural. The information is in the rungs. Each rung is a pair of smaller molecules called bases, and there are only four of them, usually written A, T, C and G. They pair strictly: A always opposite T, C always opposite G. The order of those pairs along the ladder is the message.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 200" role="img" aria-label="A section of DNA drawn as a twisted ladder: two spiralling strands joined by rungs.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <polyline points="150.0,18.0 155.6,20.0 161.0,22.0 166.2,24.0 170.9,26.0 175.0,28.0 178.5,30.0 181.1,32.0 183.0,34.0 183.9,36.0 183.9,38.0 183.0,40.0 181.1,42.0 178.5,44.0 175.0,46.0 170.9,48.0 166.2,50.0 161.0,52.0 155.6,54.0 150.0,56.0 144.4,58.0 139.0,60.0 133.8,62.0 129.1,64.0 125.0,66.0 121.5,68.0 118.9,70.0 117.0,72.0 116.1,74.0 116.1,76.0 117.0,78.0 118.9,80.0 121.5,82.0 125.0,84.0 129.1,86.0 133.8,88.0 139.0,90.0 144.4,92.0 150.0,94.0 155.6,96.0 161.0,98.0 166.2,100.0 170.9,102.0 175.0,104.0 178.5,106.0 181.1,108.0 183.0,110.0 183.9,112.0 183.9,114.0 183.0,116.0 181.1,118.0 178.5,120.0 175.0,122.0 170.9,124.0 166.2,126.0 161.0,128.0 155.6,130.0 150.0,132.0 144.4,134.0 139.0,136.0 133.8,138.0 129.1,140.0 125.0,142.0 121.5,144.0 118.9,146.0 117.0,148.0 116.1,150.0 116.1,152.0 117.0,154.0 118.9,156.0 121.5,158.0 125.0,160.0 129.1,162.0 133.8,164.0 139.0,166.0 144.4,168.0 150.0,170.0 155.6,172.0 161.0,174.0 166.2,176.0 170.9,178.0 175.0,180.0 178.5,182.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <polyline points="150.0,18.0 144.4,20.0 139.0,22.0 133.8,24.0 129.1,26.0 125.0,28.0 121.5,30.0 118.9,32.0 117.0,34.0 116.1,36.0 116.1,38.0 117.0,40.0 118.9,42.0 121.5,44.0 125.0,46.0 129.1,48.0 133.8,50.0 139.0,52.0 144.4,54.0 150.0,56.0 155.6,58.0 161.0,60.0 166.2,62.0 170.9,64.0 175.0,66.0 178.5,68.0 181.1,70.0 183.0,72.0 183.9,74.0 183.9,76.0 183.0,78.0 181.1,80.0 178.5,82.0 175.0,84.0 170.9,86.0 166.2,88.0 161.0,90.0 155.6,92.0 150.0,94.0 144.4,96.0 139.0,98.0 133.8,100.0 129.1,102.0 125.0,104.0 121.5,106.0 118.9,108.0 117.0,110.0 116.1,112.0 116.1,114.0 117.0,116.0 118.9,118.0 121.5,120.0 125.0,122.0 129.1,124.0 133.8,126.0 139.0,128.0 144.4,130.0 150.0,132.0 155.6,134.0 161.0,136.0 166.2,138.0 170.9,140.0 175.0,142.0 178.5,144.0 181.1,146.0 183.0,148.0 183.9,150.0 183.9,152.0 183.0,154.0 181.1,156.0 178.5,158.0 175.0,160.0 170.9,162.0 166.2,164.0 161.0,166.0 155.6,168.0 150.0,170.0 144.4,172.0 139.0,174.0 133.8,176.0 129.1,178.0 125.0,180.0 121.5,182.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <g stroke="currentColor" stroke-width="0.9">
+          <line x1="166.2" y1="24.0" x2="133.8" y2="24.0"/>
+          <line x1="181.1" y1="32.0" x2="118.9" y2="32.0"/>
+          <line x1="183.0" y1="40.0" x2="117.0" y2="40.0"/>
+          <line x1="170.9" y1="48.0" x2="129.1" y2="48.0"/>
+          <line x1="129.1" y1="64.0" x2="170.9" y2="64.0"/>
+          <line x1="117.0" y1="72.0" x2="183.0" y2="72.0"/>
+          <line x1="118.9" y1="80.0" x2="181.1" y2="80.0"/>
+          <line x1="133.8" y1="88.0" x2="166.2" y2="88.0"/>
+          <line x1="155.6" y1="96.0" x2="144.4" y2="96.0"/>
+          <line x1="175.0" y1="104.0" x2="125.0" y2="104.0"/>
+          <line x1="183.9" y1="112.0" x2="116.1" y2="112.0"/>
+          <line x1="178.5" y1="120.0" x2="121.5" y2="120.0"/>
+          <line x1="161.0" y1="128.0" x2="139.0" y2="128.0"/>
+          <line x1="139.0" y1="136.0" x2="161.0" y2="136.0"/>
+          <line x1="121.5" y1="144.0" x2="178.5" y2="144.0"/>
+          <line x1="116.1" y1="152.0" x2="183.9" y2="152.0"/>
+          <line x1="125.0" y1="160.0" x2="175.0" y2="160.0"/>
+          <line x1="144.4" y1="168.0" x2="155.6" y2="168.0"/>
+          <line x1="166.2" y1="176.0" x2="133.8" y2="176.0"/>
+        </g>
+        <text x="236" y="78">the two sides spiral</text>
+        <text x="236" y="94">around each other</text>
+        <text x="236" y="126">each rung is a pair:</text>
+        <text x="236" y="142">A opposite T,</text>
+        <text x="236" y="158">C opposite G</text>
+        <g stroke="currentColor" stroke-width="0.7" fill="none">
+          <path d="M232 74 L196 60"/>
+          <path d="M232 130 L178 122"/>
+        </g>
+      </g>
+    </svg>
+    <figcaption>DNA, drawn as the twisted ladder it forms. The two sides spiral around each other and the rungs join them.</figcaption>
+  </figure>
+
+  <figure>
+    <svg viewBox="0 0 420 150" role="img" aria-label="The four bases drawn as interlocking shapes: A with a spike fits T with a matching notch, and C with a rounded tab fits G with a matching socket.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <path d="M40 26 H168 L188 40 L168 54 H40 Z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M196 26 H344 V 54 H196 L216 40 Z" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="150" y="44" text-anchor="middle" font-size="13">A</text><text x="240" y="44" text-anchor="middle" font-size="13">T</text>
+        <path d="M40 96 H170 A 14 14 0 0 1 170 124 H40 Z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M198 96 A 14 14 0 0 1 198 124 H344 V 96 Z" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="150" y="114" text-anchor="middle" font-size="13">C</text><text x="240" y="114" text-anchor="middle" font-size="13">G</text>
+        <text x="356" y="44">A fits T</text>
+        <text x="356" y="114">C fits G</text>
+      </g>
+    </svg>
+    <figcaption>The four bases, drawn as shapes that fit. A has a spike and T has a matching notch. C has a rounded tab and G has a matching socket. No other combination fits, which is why A is always opposite T and C is always opposite G.</figcaption>
+  </figure>
+
+  <p>That strict pairing is what allows the molecule to be copied. Unzip the ladder down the middle and each half specifies what the missing half must have been, because A can only have faced T. Each half rebuilds its partner, and one molecule becomes two identical ones.</p>
+
+  <p>A section of DNA that codes for a particular feature is a <span class="term">gene</span>. Genes are the units that get inherited, and an adaptation is, at bottom, a gene or a set of genes that produce something useful.</p>
+
+  <p>The passing on happens through <span class="term">gametes</span>, the sex cells: egg and sperm in animals, egg and pollen in plants. Each carries half a set of genes. When two gametes fuse, at <span class="term">fertilisation</span>, they form a single cell called a <span class="term">zygote</span> with a complete set, half from each parent. Every multicellular organism you have ever met began as one of these, including you, and every cell in your body is descended from it by division.</p>
+</section>
+
+<section>
+  <h3>Are all living things related?</h3>
+
+  <p>Every organism that has been examined uses DNA: the same molecule, with the same four bases, pairing the same way, read in the same direction, using very nearly the same code to turn a sequence into a protein. Bacteria, kauri trees, fungi, whales, and the mould on bread. If life had begun several separate times, each origin would be expected to use a different molecule, or at least a different code.</p>
+
+  <p>Many other chemistries could store information, so there is no necessary reason for this particular one. Inheritance from a shared ancestor accounts for it; coincidence does not.</p>
+
+  <p>The similarities are also graded. You share a great deal of your DNA with a chimpanzee, somewhat less with a mouse, less again with a fish, and a surprising amount with a yeast cell, because the machinery for releasing energy from sugar is so old that it predates the split. If you sort organisms by how much DNA they share, you get a branching tree. It is the same tree that classification produced from looking at feathers and scales and skeletons, worked out by people who knew nothing about DNA at all.</p>
+
+  <p>Two independent methods, using different evidence, produce the same tree. Agreement between independent lines of evidence is what scientific conclusions are built on, and it is the main reason this one is not seriously disputed.</p>
+
+  <p>Trace any two living things back far enough and the lines meet. Every organism now alive sits at the tip of a branch, and the branches join.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 220" role="img" aria-label="A branching tree on a time axis: the kauri line separates first, then yeast, with tuatara and human lines separating most recently.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <path d="M73.3 42 H340 M156.7 82 H340 M286.7 122 H340 M286.7 162 H340 M286.7 122 V 162 M156.7 142 H286.7 M156.7 82 V 142 M73.3 112 H156.7 M73.3 42 V 112 M73.3 112 H43.3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="346" y="46">kauri</text>
+        <text x="346" y="86">yeast</text>
+        <text x="346" y="126">tuatara</text>
+        <text x="346" y="166">you</text>
+        <line x1="36" y1="186" x2="344" y2="186" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+        <line x1="90.0" y1="186" x2="90.0" y2="191" stroke="currentColor" stroke-width="1"/><text x="90.0" y="203" text-anchor="middle" font-size="10">1500</text>
+        <line x1="173.3" y1="186" x2="173.3" y2="191" stroke="currentColor" stroke-width="1"/><text x="173.3" y="203" text-anchor="middle" font-size="10">1000</text>
+        <line x1="256.7" y1="186" x2="256.7" y2="191" stroke="currentColor" stroke-width="1"/><text x="256.7" y="203" text-anchor="middle" font-size="10">500</text>
+        <line x1="340.0" y1="186" x2="340.0" y2="191" stroke="currentColor" stroke-width="1"/><text x="340.0" y="203" text-anchor="middle" font-size="10">0</text>
+        <text x="36" y="218" font-size="10">millions of years ago, approximately</text>
+      </g>
+    </svg>
+    <figcaption>Each join is a shared ancestor, placed at roughly the time the two lines separated. The kauri's line separated first, then the yeast's, while the tuatara's line and yours stayed together until about 320 million years ago. Yeast is a closer relative of yours than the kauri is. The dates come from comparing DNA sequences alongside the fossil record, and each carries a margin of error of tens of millions of years.</figcaption>
+  </figure>
+
+  <p>Viruses are a case that does not resolve. They have DNA, or in some cases the closely related molecule RNA. They carry genes and they evolve. They cannot respire, cannot grow, and cannot reproduce without using a living cell to do it, and they are not made of cells. Measured against MRS GREN they fail several of the tests.</p>
+
+  <p>Biologists disagree about whether viruses are alive. The disagreement is about where the boundary of the definition is placed rather than about any missing evidence, so collecting more data does not settle it.</p>
+</section>
+
+<section>
+  <h3>Words used here</h3>
+
+  <dl class="glossary">
+    <dt>MRS GREN</dt><dd>The seven things a living organism does: movement, respiration, sensitivity, growth, reproduction, excretion, nutrition.</dd>
+    <dt>Biodiversity</dt><dd>The range and variety of living things.</dd>
+    <dt>Classification</dt><dd>Sorting organisms into groups by shared features.</dd>
+    <dt>Adaptation</dt><dd>A feature that gives an organism an advantage where it lives.</dd>
+    <dt>Natural selection</dt><dd>The process by which helpful variations become more common, because the individuals with them survive and breed more often.</dd>
+    <dt>Evolution</dt><dd>The change in a species over many generations that natural selection produces.</dd>
+    <dt>DNA</dt><dd>The molecule that stores inherited instructions, shaped as a twisted ladder.</dd>
+    <dt>Double helix</dt><dd>The twisted ladder shape of DNA.</dd>
+    <dt>Base</dt><dd>One of the four molecules making up the rungs: A, T, C, G. A pairs with T, C pairs with G.</dd>
+    <dt>Gene</dt><dd>A section of DNA that codes for a particular feature.</dd>
+    <dt>Nucleus</dt><dd>The compartment inside a cell where the DNA is kept.</dd>
+    <dt>Gamete</dt><dd>A sex cell, carrying half a set of genes. Egg, sperm, pollen.</dd>
+    <dt>Zygote</dt><dd>The single cell formed when two gametes fuse. Every organism starts as one.</dd>
+  </dl>
+</section>
+
+<!-- ============ OPTIONAL BACK SECTION ============ -->
+
+<section class="chapter-opener">
+  <h2>A Few Extra Things</h2>
+
+  <p>Four things connected to the chapters that did not fit inside them.</p>
+
+  <h3>Ions as jigsaw pieces</h3>
+
+  <p>Ions combine in whole numbers, and the numbers are set by the charges. Drawn as jigsaw pieces, a charge of +1 is one tab and a charge of &minus;1 is one slot. A piece with two tabs needs two single-slot pieces to fill them.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 304" role="img" aria-label="Ions drawn as jigsaw pieces: sodium with one tab fits one chloride, magnesium with two tabs needs two chlorides, and calcium with two tabs fits one oxide with two slots.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <text x="18" y="26" font-size="11">One tab fills one slot</text>
+        <path d="M18 36 H88 V42 A 8 8 0 0 1 88 58 V64 H18 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="50" y="54" text-anchor="middle" font-size="13">Na</text><text x="64" y="47" font-size="9">+</text>
+        <path d="M96 36 H170 V64 H96 V58 A 8 8 0 0 0 96 42 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="132" y="54" text-anchor="middle" font-size="13">Cl</text><text x="146" y="47" font-size="9">&minus;</text>
+        <text x="188" y="54">makes NaCl</text>
+        <text x="18" y="100" font-size="11">Two tabs need two slots</text>
+        <path d="M18 110 H88 V120 A 8 8 0 0 1 88 136 V154 A 8 8 0 0 1 88 170 V180 H18 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="50" y="149" text-anchor="middle" font-size="13">Mg</text><text x="64" y="142" font-size="9">2+</text>
+        <path d="M96 110 H170 V146 H96 V136 A 8 8 0 0 0 96 120 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="132" y="132" text-anchor="middle" font-size="13">Cl</text><text x="146" y="125" font-size="9">&minus;</text>
+        <path d="M96 148 H170 V180 H96 V170 A 8 8 0 0 0 96 154 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="132" y="168" text-anchor="middle" font-size="13">Cl</text><text x="146" y="161" font-size="9">&minus;</text>
+        <text x="188" y="149">makes MgCl</text><text x="256" y="153" font-size="9">2</text>
+        <text x="18" y="216" font-size="11">Two tabs, two slots, one piece each</text>
+        <path d="M18 226 H88 V236 A 8 8 0 0 1 88 252 V268 A 8 8 0 0 1 88 284 V292 H18 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="50" y="263" text-anchor="middle" font-size="13">Ca</text><text x="64" y="256" font-size="9">2+</text>
+        <path d="M96 226 H170 V292 H96 V284 A 8 8 0 0 0 96 268 V252 A 8 8 0 0 0 96 236 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="132" y="263" text-anchor="middle" font-size="13">O</text><text x="146" y="256" font-size="9">2&minus;</text>
+        <text x="188" y="263">makes CaO</text>
+      </g>
+    </svg>
+    <figcaption>One tab is one unit of positive charge, one slot is one unit of negative charge. Magnesium is 2+, so it has two tabs and takes two chloride pieces. Calcium is 2+ and oxide is 2&minus;, so a single piece of each fits.</figcaption>
+  </figure>
+
+  <p>These pieces all combine with each other, as long as every tab meets a slot.</p>
+
+  <table>
+    <tr><th>Tabs (positive)</th><th>Slots (negative)</th></tr>
+    <tr><td>Na<sup>+</sup>, K<sup>+</sup></td><td>Cl<sup>&minus;</sup>, OH<sup>&minus;</sup>, NO<sub>3</sub><sup>&minus;</sup></td></tr>
+    <tr><td>Mg<sup>2+</sup>, Ca<sup>2+</sup>, Cu<sup>2+</sup></td><td>O<sup>2&minus;</sup>, SO<sub>4</sub><sup>2&minus;</sup>, CO<sub>3</sub><sup>2&minus;</sup></td></tr>
+    <tr><td>Al<sup>3+</sup></td><td>&nbsp;</td></tr>
+  </table>
+
+  <p>Aluminium has three tabs, which is the one that takes some arranging. Six is the smallest number that both three and two divide into, so it takes two aluminium pieces and three oxide pieces.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 214" role="img" aria-label="Two aluminium pieces with three tabs each interlocking with three oxide pieces with two slots each.">
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="currentColor">
+        <path d="M20 18 H90 V26 A 8 8 0 0 1 90 42 V56 A 8 8 0 0 1 90 72 V86 A 8 8 0 0 1 90 102 V108 H20 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="55" y="59" text-anchor="middle" font-size="13">Al</text><text x="55" y="75" text-anchor="middle" font-size="9">3+</text>
+        <path d="M20 112 H90 V118 A 8 8 0 0 1 90 134 V148 A 8 8 0 0 1 90 164 V178 A 8 8 0 0 1 90 194 V202 H20 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="55" y="155" text-anchor="middle" font-size="13">Al</text><text x="55" y="171" text-anchor="middle" font-size="9">3+</text>
+        <path d="M98 18 H168 V78 H98 V72 A 8 8 0 0 0 98 56 V42 A 8 8 0 0 0 98 26 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="133" y="52" text-anchor="middle" font-size="13">O</text><text x="147" y="44" font-size="9">2&#8722;</text>
+        <path d="M98 82 H168 V138 H98 V134 A 8 8 0 0 0 98 118 V102 A 8 8 0 0 0 98 86 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="133" y="114" text-anchor="middle" font-size="13">O</text><text x="147" y="106" font-size="9">2&#8722;</text>
+        <path d="M98 142 H168 V202 H98 V194 A 8 8 0 0 0 98 178 V164 A 8 8 0 0 0 98 148 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="133" y="174" text-anchor="middle" font-size="13">O</text><text x="147" y="166" font-size="9">2&#8722;</text>
+        <text x="186" y="96">2 aluminium pieces carry 6 tabs</text>
+        <text x="186" y="112">3 oxide pieces carry 6 slots</text>
+        <text x="186" y="136">makes Al</text><text x="231" y="140" font-size="9">2</text><text x="236" y="136">O</text><text x="244" y="140" font-size="9">3</text>
+      </g>
+    </svg>
+    <figcaption>Aluminium oxide, Al<sub>2</sub>O<sub>3</sub>. Two aluminium pieces supply six tabs between them and three oxide pieces supply six slots, so nothing is left over. This compound is the main ingredient of rubies and sapphires.</figcaption>
+  </figure>
+
+  <h3>The pattern in the periodic table</h3>
+
+  <p>The periodic table in the first chapter is drawn as plain outlines. Colouring the columns, one colour per column, shows the shared outer electron count as a shape rather than as a rule.</p>
+
+  <h3>A lens and a sheet of paper</h3>
+
+  <p>A magnifying glass held near a window, with a sheet of paper behind it, projects a picture of what is outside onto the paper. There is one distance at which the picture is sharp, and it is upside down. This is the same process the eye carries out.</p>
+
+  <h3>Cohesion and adhesion at a bench</h3>
+
+  <p>A glass filled past the brim holds a dome of water above the rim before it spills, which is cohesion. Water poured slowly along a taut string runs down the string instead of falling, which is cohesion and adhesion acting together.</p>
+</section>
+
+</div>
+
+<script>
+  (function () {
+    var SIZES   = [0.95, 1.0625, 1.2, 1.35, 1.5, 1.7, 1.95, 2.25];
+    var SPACING = [1.45, 1.6, 1.75, 1.95, 2.2, 2.5];
+
+    var root = document.documentElement;
+    var size = document.getElementById('size');
+    var space = document.getElementById('space');
+    var sample = document.getElementById('sizeout');
+
+    function store(key, value) {
+      try { localStorage.setItem(key, value); } catch (e) {}
+    }
+    function recall(key, fallback) {
+      try {
+        var v = localStorage.getItem(key);
+        return v === null ? fallback : v;
+      } catch (e) { return fallback; }
+    }
+
+    function applySize() {
+      var i = Math.min(SIZES.length - 1, Math.max(0, parseInt(size.value, 10) || 0));
+      root.style.setProperty('--fs', SIZES[i] + 'rem');
+      sample.style.fontSize = Math.min(1.5, 0.78 + i * 0.1) + 'rem';
+      store('size', i);
+    }
+    function applySpace() {
+      var i = Math.min(SPACING.length - 1, Math.max(0, parseInt(space.value, 10) || 0));
+      root.style.setProperty('--lh', SPACING[i]);
+      store('space', i);
+    }
+
+    size.value = recall('size', size.value);
+    space.value = recall('space', space.value);
+    applySize();
+    applySpace();
+
+    size.addEventListener('input', applySize);
+    space.addEventListener('input', applySpace);
+  })();
+</script>
+
+</body>
+</html>
